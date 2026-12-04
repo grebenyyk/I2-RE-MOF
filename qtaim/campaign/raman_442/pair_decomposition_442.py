@@ -24,6 +24,7 @@ OUT = '/workspace/dimitry/calc/qe/i2_mof/PBE_final_results_442/raman_442'
 RY_TO_CM = 3634.77
 M_I = 126.904
 MU = M_I / 2.0
+TF = 0.3 * (3*np.pi**2)**(2/3)
 
 SYS = [('st_poly_lS5', 'Y-MOFst(poly)'), ('vc_poly_lS3', 'Y-MOFvc(poly)'),
        ('act_poly_lS2', 'Y-MOFact(poly)'), ('act_mol_rd', 'Y-MOFact(mol)'),
@@ -34,12 +35,23 @@ qrows = {}
 for r in list(csv.DictReader(open(f'{TAB}/BCP_II_full_442.csv'))):
     key = (r['System'], frozenset(re.findall(r'I(\d+)', r['Bond'])))
     qrows.setdefault(key, []).append((float(r['d_pair(A)']), float(r['rho_BCP(e/bohr3)']), float(r['E=-V/2'])))
+# adduct rows from its own BCP table (same QTAIM footing)
+for r in list(csv.DictReader(open('/workspace/dimitry/calc/qe/i2_mof/PBE_final_results_442/raman_442/BCP_adduct.csv'))):
+    if r['BONDED(0.02)'] == '1':
+        lab = re.findall(r'I(\d+)', r['Bond'])
+        rb, lb = float(r['rho_BCP(e/bohr3)']), float(r['lap(e/bohr3)'])
+        g = TF * rb**(5/3) + lb/6; v = lb/4 - 2*g        # Abramov (a.u.)
+        qrows.setdefault(('Y-MOFadduct(test)', frozenset(lab)), []).append(
+            (float(r['d_pair(A)']), rb, -v/2*2625.4996))
 import re
 
 out_rows = []
 fig, axes = plt.subplots(1, 3, figsize=(15, 4.6))
 colors = {'Y-MOFst(poly)': '#1f77b4', 'Y-MOFvc(poly)': '#d62728', 'Y-MOFact(poly)': '#2ca02c',
           'Y-MOFact(mol)': '#7f7f7f', 'Y-MOFadduct(test)': '#9467bd'}
+for sname, col in colors.items():
+    axes[0].scatter([], [], color=col, s=28, edgecolors='k', lw=.3,
+                   label=sname.replace('Y-MOF', '').replace('(poly)', ' poly').replace('(mol)', ' mol').replace('(test)', ' test'))
 for tag, sname in SYS:
     f = np.load(f'{C}/{tag}/raman/freqs.npy')
     a = np.load(f'{C}/{tag}/raman/raman_activities.npy')
@@ -94,9 +106,8 @@ for tag, sname in SYS:
             axes[1].scatter(ev, nu_loc, s=28, color=col, alpha=0.85, edgecolors='k', lw=.3)
         if np.isfinite(nu_ped):
             axes[2].scatter(nu_loc, nu_ped, s=28, color=col, alpha=0.85, edgecolors='k', lw=.3)
-        axes[0].scatter([], [], color=col, label=sname.replace('Y-MOF', ''))  # legend proxy
 for ax, xl, yl in zip(axes, ('rho_BCP (e/Bohr$^{-3}$)', 'E(I-I) = -V/2 (kJ/mol)', 'local $\\nu_p$ (cm$^{-1}$)'),
-                      ('local $\\nu_p$ (cm$^{-1}$)', 'local $\\nu_p$ (cm$^{-1}$)', 'PED-avg band $\\nu$ (cm$^{-1}$)')):
+                      ('local (isolated-pair) $\\nu_p$ (cm$^{-1}$)', 'local (isolated-pair) $\\nu_p$ (cm$^{-1}$)', 'PED-weighted observed band (cm$^{-1}$)')):
     ax.set_xlabel(xl, fontsize=9); ax.set_ylabel(yl, fontsize=9)
     ax.tick_params(labelsize=8)
 axes[0].legend(fontsize=7, frameon=False)
@@ -105,7 +116,7 @@ lims = [50, 240]
 axes[2].plot(lims, lims, 'k--', lw=0.7)
 axes[2].set_xlim(lims); axes[2].set_ylim(lims)
 axes[2].text(60, 210, 'y=x', fontsize=8, color='0.4')
-fig.suptitle('Per-pair decomposition: local diatomic frequencies vs QTAIM descriptors', fontsize=10.5)
+fig.suptitle('Per-pair decomposition: local (isolated-diatomic) frequency vs QTAIM descriptors and vs observed bands', fontsize=10.5)
 fig.tight_layout(rect=[0, 0, 1, 0.96])
 fig.savefig(f'{OUT}/pairs_correlation_442.png', dpi=200)
 fig.savefig(f'{OUT}/pairs_correlation_442.pdf')
