@@ -77,7 +77,7 @@ for tag, sname in SYS:
         ped_num, ped_den = [], []
         contrib = []
         for k, ix in enumerate(np.argsort(f)[::-1]):
-            if a[ix] < 1.0 or f[ix] < 15:
+            if a[ix] < 10.0 or f[ix] < 15:      # visible bands only (weak modes excluded from the average)
                 continue
             e = evecs[:, ix]
             s = np.dot(e[3*j:3*j+3]-e[3*i:3*i+3], u)/np.sqrt(2)
@@ -107,7 +107,7 @@ for tag, sname in SYS:
         if np.isfinite(nu_ped):
             axes[2].scatter(nu_loc, nu_ped, s=28, color=col, alpha=0.85, edgecolors='k', lw=.3)
 for ax, xl, yl in zip(axes, ('rho_BCP (e/Bohr$^{-3}$)', 'E(I-I) = -V/2 (kJ/mol)', 'local $\\nu_p$ (cm$^{-1}$)'),
-                      ('local (isolated-pair) $\\nu_p$ (cm$^{-1}$)', 'local (isolated-pair) $\\nu_p$ (cm$^{-1}$)', 'PED-weighted observed band (cm$^{-1}$)')):
+                      ('local (isolated-pair) $\\nu_p$ (cm$^{-1}$)', 'local (isolated-pair) $\\nu_p$ (cm$^{-1}$)', 'PED-weighted band (activity $\\geq$ 10) (cm$^{-1}$)')):
     ax.set_xlabel(xl, fontsize=9); ax.set_ylabel(yl, fontsize=9)
     ax.tick_params(labelsize=8)
 axes[0].legend(fontsize=7, frameon=False)
@@ -124,7 +124,7 @@ fig.savefig(f'{OUT}/pairs_correlation_442.pdf')
 with open(f'{OUT}/pairs_analysis_442.csv', 'w', newline='') as fh:
     w = csv.writer(fh)
     w.writerow(['system', 'pair', 'd_FD_geom(A)', 'd_S11(A)', 'rho_BCP(e/Bohr3)', 'E=-V/2(kJ/mol)',
-                'K_local(Ry/Bohr2)', 'nu_local(cm-1)', 'nu_PEDavg(cm-1)', 'PED>=10%: band(PED%)'])
+                'K_local(Ry/Bohr2)', 'nu_local(cm-1)', 'nu_PEDavg(cm-1)', 'PED>=10%: band(PED%) [bands with activity>=10]'])
     for r in out_rows:
         w.writerow(r)
 print(f'pairs_analysis_442.csv: {len(out_rows)} pairs')
