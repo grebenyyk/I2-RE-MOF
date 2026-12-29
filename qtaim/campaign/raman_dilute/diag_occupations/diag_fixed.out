@@ -1,0 +1,796 @@
+
+     Program PWSCF v.7.5 starts on 21Dec2026 at 19:27: 1 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       2 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                     2
+
+     MPI processes distributed on     1 nodes
+     218567 MiB available memory on the printing compute node when the environment starts
+ 
+     Reading input from diag_fixed.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file Y.pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  4S 4P renormalized
+     file I.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  5S renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+ 
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+ 
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        9815    4895   1223              1305987   461613   57675
+ 
+     Using Slab Decomposition
+ 
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      16.8843  a.u.
+     unit-cell volume          =    9667.0372 (a.u.)^3
+     number of atoms/cell      =           74
+     number of atomic types    =            5
+     number of electrons       =       342.00
+     number of Kohn-Sham states=          171
+     kinetic-energy cutoff     =      50.0000  Ry
+     charge density cutoff     =     400.0000  Ry
+     scf convergence threshold =      1.0E-08
+     mixing beta               =       0.2000
+     number of iterations used =           16  local-TF  mixing
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+
+     GPU acceleration is ACTIVE.  1 visible GPUs per MPI rank
+
+
+     celldm(1)=  16.884325  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.081255   0.000000 )  
+               a(3) = (  -0.421113   0.000000   1.857437 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000 -0.000000  0.226717 )  
+               b(2) = (  0.000000  0.924851 -0.000000 )  
+               b(3) = (  0.000000  0.000000  0.538376 )  
+
+
+     PseudoPot. # 1 for C  read from file:
+     /workspace/qe-7.5/pseudo/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5f16ad9a65e90284d1d834d4ab3b0f7d
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for H  read from file:
+     /workspace/qe-7.5/pseudo/H.pbe-kjpaw.UPF
+     MD5 check sum: a225a3f3a1be5237eb8f6a7e61cbb4ee
+     Pseudo is Projector augmented-wave, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso (espresso distribution)
+     Shape of augmentation charge: PSQ
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for O  read from file:
+     /workspace/qe-7.5/pseudo/O.pbe-kjpaw.UPF
+     MD5 check sum: c7f41d994d4e90c1781f5cd713c45011
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso (espresso distribution)
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for Y  read from file:
+     /workspace/qe-7.5/pseudo/Y.pbe-spn-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: d52e8d8ffa9ef5a9f13bb13aaba2e897
+     Pseudo is Projector augmented-wave + core cor, Zval = 11.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.2.2
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1223 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 5 for I  read from file:
+     /workspace/qe-7.5/pseudo/I.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: cd3d296c3308a581e1559a0c8a554cb5
+     Pseudo is Projector augmented-wave + core cor, Zval =  7.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1247 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     C                 4.00    12.01100     C ( 1.00)
+     H                 1.00     1.00800     H ( 1.00)
+     O                 6.00    15.99900     O ( 1.00)
+     Y                11.00    88.90600     Y ( 1.00)
+     I                 7.00   126.90400     I ( 1.00)
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        C      tau(   1) = (   0.3693081   0.0362221   0.0731830  )
+         2        C      tau(   2) = (  -0.0630421   0.0167595   0.9714394  )
+         3        C      tau(   3) = (   0.0050121   0.3740062   0.2769438  )
+         4        C      tau(   4) = (   0.0055325   0.4582360   0.1326210  )
+         5        C      tau(   5) = (   0.1400718   0.4935931   0.0570233  )
+         6        C      tau(   6) = (   0.8693081   0.5044056   0.0731830  )
+         7        C      tau(   7) = (   0.5048814   0.3997401   0.7353592  )
+         8        C      tau(   8) = (   0.3912887   0.4711029   0.8332461  )
+         9        C      tau(   9) = (   0.2388850   0.4864568   0.7860672  )
+        10        C      tau(  10) = (   0.4369579   0.5238682   0.9714394  )
+        11        C      tau(  11) = (   0.7388850   0.0541709   0.7860672  )
+        12        C      tau(  12) = (   0.5050121   0.1666214   0.2769438  )
+        13        C      tau(  13) = (   0.6400718   0.0470346   0.0570233  )
+        14        C      tau(  14) = (   0.5740057   0.9403677   1.1220775  )
+        15        C      tau(  15) = (   0.6875983   1.0117306   1.0241906  )
+        16        C      tau(  16) = (  -0.1599980   1.0270844   1.0713695  )
+        17        C      tau(  17) = (   0.6419291   1.0644959   0.8859973  )
+        18        C      tau(  18) = (   0.5738750   0.7072491   1.5804929  )
+        19        C      tau(  19) = (   0.5733545   0.6230193   1.7248157  )
+        20        C      tau(  20) = (   0.4388152   0.5876623   1.8004134  )
+        21        C      tau(  21) = (  -0.2904211   0.5768497   1.7842537  )
+        22        C      tau(  22) = (   0.5055325   0.0823917   0.1326210  )
+        23        C      tau(  23) = (  -0.1087113   0.0695247   0.8332461  )
+        24        C      tau(  24) = (   0.0048814   0.1408876   0.7353592  )
+        25        C      tau(  25) = (  -0.0611848   1.0342207   1.8004134  )
+        26        C      tau(  26) = (   0.0733545   0.9988637   1.7248157  )
+        27        C      tau(  27) = (   0.0738750   0.9146339   1.5804929  )
+        28        C      tau(  28) = (   0.1419291   0.5573871   0.8859973  )
+        29        C      tau(  29) = (   0.3400020   0.5947985   1.0713695  )
+        30        C      tau(  30) = (   0.1875983   0.6101524   1.0241906  )
+        31        C      tau(  31) = (   0.0740057   0.6815152   1.1220775  )
+        32        C      tau(  32) = (   0.2095789   1.0450333   1.7842537  )
+        33        H      tau(  33) = (   0.2816065   0.0621722   0.1225908  )
+        34        H      tau(  34) = (   0.2972805   1.0190831   1.7348459  )
+        35        H      tau(  35) = (  -0.1901861   0.9392865   1.6791228  )
+        36        H      tau(  36) = (   0.0365833   0.0290858   0.9991152  )
+        37        H      tau(  37) = (   0.7816065   0.4784555   0.1225908  )
+        38        H      tau(  38) = (   0.2690732   0.3986588   0.1783139  )
+        39        H      tau(  39) = (   0.5423037   1.0521695   0.8583215  )
+        40        H      tau(  40) = (   0.7690732   0.1419688   0.1783139  )
+        41        H      tau(  41) = (   0.0423037   0.5697134   0.8583215  )
+        42        H      tau(  42) = (  -0.2027195   0.6027998   1.7348459  )
+        43        H      tau(  43) = (   0.3098139   0.6825965   1.6791228  )
+        44        H      tau(  44) = (   0.5365833   0.5115419   0.9991152  )
+        45        O      tau(  45) = (  -0.0498754   0.9050107   1.5110248  )
+        46        O      tau(  46) = (   0.1121966   0.7563381   1.2372386  )
+        47        O      tau(  47) = (  -0.0640778   0.6595657   1.0977451  )
+        48        O      tau(  48) = (   0.3020482   0.6319937   1.7552777  )
+        49        O      tau(  49) = (  -0.3059235   0.7636906   1.5346142  )
+        50        O      tau(  50) = (   0.4501246   0.7168723   1.5110248  )
+        51        O      tau(  51) = (  -0.1104444   0.9817798   1.2056622  )
+        52        O      tau(  52) = (   0.4359222   0.9623172   1.0977451  )
+        53        O      tau(  53) = (   0.6121966   0.8655449   1.2372386  )
+        54        O      tau(  54) = (   0.3895556   0.6401031   1.2056622  )
+        55        O      tau(  55) = (   0.3848106   0.2230630   0.3228225  )
+        56        O      tau(  56) = (   0.7768388   0.0913661   0.1021590  )
+        57        O      tau(  57) = (   0.1893315   0.4411522   0.6517745  )
+        58        O      tau(  58) = (   0.6429648   0.4216896   0.7596916  )
+        59        O      tau(  59) = (   0.4666904   0.3249172   0.6201981  )
+        60        O      tau(  60) = (   0.2768388   0.4492616   0.1021590  )
+        61        O      tau(  61) = (   0.8848106   0.3175647   0.3228225  )
+        62        O      tau(  62) = (   0.1287624   0.3643830   0.3464119  )
+        63        O      tau(  63) = (   0.6893315   0.0994755   0.6517745  )
+        64        O      tau(  64) = (   0.1429648   0.1189381   0.7596916  )
+        65        O      tau(  65) = (  -0.0333096   0.2157104   0.6201981  )
+        66        O      tau(  66) = (  -0.1979518   0.9898892   1.7552777  )
+        67        O      tau(  67) = (   0.1940765   0.8581923   1.5346142  )
+        68        O      tau(  68) = (   0.6287624   0.1762446   0.3464119  )
+        69        Y      tau(  69) = (  -0.1598088   0.7670750   1.3241109  )
+        70        Y      tau(  70) = (   0.2386958   0.2264473   0.5333258  )
+        71        Y      tau(  71) = (   0.7386958   0.3141804   0.5333258  )
+        72        Y      tau(  72) = (   0.3401912   0.8548080   1.3241109  )
+        73        I      tau(  73) = (   0.8095183   0.8214026   0.3703497  )
+        74        I      tau(  74) = (   0.5702500   0.6116658   0.3897202  )
+
+     --------------------------------------------
+     DFT-D3 Dispersion Correction (3-body terms):
+     --------------------------------------------
+       Reference C6 values for interpolation: 
+
+         atom   Coordination number   C6
+         H          0.912             6.05
+         H          0.000            15.18
+         C          0.000            98.23
+         C          0.987            86.49
+         C          1.998            58.72
+         C          2.999            51.56
+         C          3.984            36.41
+         O          0.000            31.01
+         O          0.993            25.63
+         O          1.989            20.74
+         Y          0.000          4731.78
+         Y          1.915          2264.60
+         Y          2.890           902.17
+         I          0.000           703.93
+         I          0.997           717.00
+
+       Values used:
+
+         atom   Coordination number  R0_AB[au]  C6      C8
+         C          3.224            2.750     49.78   1439.62
+         C          3.218            2.750     49.85   1441.65
+         C          3.348            2.750     47.54   1374.98
+         C          3.228            2.750     49.72   1437.97
+         C          3.208            2.750     49.97   1445.13
+         C          3.238            2.750     49.58   1433.96
+         C          3.863            2.750     37.10   1072.90
+         C          3.249            2.750     49.43   1429.54
+         C          3.361            2.750     47.22   1365.76
+         C          3.218            2.750     49.84   1441.56
+         C          3.361            2.750     47.22   1365.63
+         C          3.350            2.750     47.50   1373.88
+         C          3.211            2.750     49.93   1444.14
+         C          3.844            2.750     37.20   1075.90
+         C          3.247            2.750     49.46   1430.48
+         C          3.360            2.750     47.26   1366.71
+         C          3.218            2.750     49.84   1441.50
+         C          3.344            2.750     47.65   1378.00
+         C          3.224            2.750     49.78   1439.60
+         C          3.210            2.750     49.94   1444.40
+         C          3.223            2.750     49.78   1439.67
+         C          3.225            2.750     49.75   1438.98
+         C          3.247            2.750     49.45   1430.25
+         C          3.844            2.750     37.20   1075.78
+         C          3.207            2.750     49.98   1445.54
+         C          3.223            2.750     49.78   1439.70
+         C          3.343            2.750     47.65   1378.01
+         C          3.218            2.750     49.84   1441.57
+         C          3.360            2.750     47.26   1366.71
+         C          3.247            2.750     49.46   1430.50
+         C          3.844            2.750     37.20   1075.91
+         C          3.224            2.750     49.77   1439.37
+         H          1.025            2.062      6.16     74.47
+         H          1.025            2.062      6.16     74.47
+         H          1.050            2.062      6.14     74.25
+         H          1.024            2.062      6.16     74.48
+         H          1.031            2.062      6.16     74.41
+         H          1.051            2.062      6.14     74.24
+         H          1.024            2.062      6.16     74.48
+         H          1.051            2.062      6.14     74.25
+         H          1.024            2.062      6.16     74.47
+         H          1.024            2.062      6.16     74.47
+         H          1.050            2.062      6.14     74.25
+         H          1.024            2.062      6.16     74.48
+         O          2.048            2.345     20.79    419.64
+         O          2.839            2.345     20.74    418.58
+         O          1.998            2.345     20.82    420.15
+         O          2.065            2.345     20.79    419.50
+         O          2.049            2.345     20.79    419.63
+         O          2.048            2.345     20.79    419.64
+         O          2.044            2.345     20.80    419.67
+         O          1.998            2.345     20.82    420.15
+         O          2.839            2.345     20.74    418.58
+         O          2.044            2.345     20.80    419.67
+         O          2.054            2.345     20.79    419.59
+         O          2.068            2.345     20.79    419.49
+         O          2.046            2.345     20.80    419.66
+         O          2.005            2.345     20.82    420.06
+         O          2.861            2.345     20.74    418.58
+         O          2.068            2.345     20.79    419.49
+         O          2.055            2.345     20.79    419.58
+         O          2.050            2.345     20.79    419.62
+         O          2.047            2.345     20.79    419.65
+         O          1.998            2.345     20.82    420.15
+         O          2.840            2.345     20.74    418.58
+         O          2.063            2.345     20.79    419.52
+         O          2.049            2.345     20.79    419.63
+         O          2.055            2.345     20.79    419.58
+         Y          7.195            3.987    902.17 172010.46
+         Y          7.232            3.987    902.17 172010.46
+         Y          8.106            3.987    902.17 172010.46
+         Y          7.195            3.987    902.17 172010.46
+         I          1.073            3.532    716.87  65843.77
+         I          2.000            3.532    717.00  65856.00
+
+         Molecular C6 ( Ry / a.u.^6 ) =    277485.12
+
+
+     number of k points=     1
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   2.0000000
+
+     Dense  grid:  1305987 G-vectors     FFT dimensions: ( 108, 120, 216)
+
+     Smooth grid:   461613 G-vectors     FFT dimensions: (  80,  90, 150)
+
+     Estimated max dynamical RAM per process >       7.29 GB
+
+     Check: negative core charge=   -0.000003
+
+     Initial potential from superposition of free atoms
+
+     starting charge     341.9823, renormalised to     342.0000
+     Starting wfcs are  296 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is       13.2 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       21.7 secs
+
+     total energy              =   -3495.32517232 Ry
+     estimated scf accuracy    <      11.85592373 Ry
+
+     iteration #  2     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.47E-03,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       30.0 secs
+
+     total energy              =   -3492.04988579 Ry
+     estimated scf accuracy    <       7.98162080 Ry
+
+     iteration #  3     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.33E-03,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       37.6 secs
+
+     total energy              =   -3492.94270024 Ry
+     estimated scf accuracy    <       1.44118514 Ry
+
+     iteration #  4     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.21E-04,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       42.8 secs
+
+     total energy              =   -3492.67411863 Ry
+     estimated scf accuracy    <       0.80233537 Ry
+
+     iteration #  5     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.35E-04,  avg # of iterations =  5.0
+
+     total cpu time spent up to now is       48.9 secs
+
+     total energy              =   -3492.78323990 Ry
+     estimated scf accuracy    <       0.44134151 Ry
+
+     iteration #  6     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.29E-04,  avg # of iterations =  5.0
+
+     total cpu time spent up to now is       58.1 secs
+
+     total energy              =   -3492.77062618 Ry
+     estimated scf accuracy    <       0.21207770 Ry
+
+     iteration #  7     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  6.20E-05,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       67.6 secs
+
+     total energy              =   -3492.77546320 Ry
+     estimated scf accuracy    <       0.08574486 Ry
+
+     iteration #  8     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-05,  avg # of iterations = 12.0
+
+     total cpu time spent up to now is       77.4 secs
+
+     total energy              =   -3492.79042666 Ry
+     estimated scf accuracy    <       0.86295581 Ry
+
+     iteration #  9     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-05,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       82.9 secs
+
+     total energy              =   -3492.80770445 Ry
+     estimated scf accuracy    <       0.83194242 Ry
+
+     iteration # 10     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-05,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       89.5 secs
+
+     total energy              =   -3492.76521214 Ry
+     estimated scf accuracy    <       0.86714542 Ry
+
+     iteration # 11     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-05,  avg # of iterations = 16.0
+
+     total cpu time spent up to now is      100.1 secs
+
+     total energy              =   -3492.79717501 Ry
+     estimated scf accuracy    <       0.04554805 Ry
+
+     iteration # 12     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.33E-05,  avg # of iterations =  9.0
+
+     total cpu time spent up to now is      108.6 secs
+
+     total energy              =   -3492.79773921 Ry
+     estimated scf accuracy    <       0.06398850 Ry
+
+     iteration # 13     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.33E-05,  avg # of iterations =  1.0
+
+     negative rho (up, down):  4.294E-07 0.000E+00
+
+     total cpu time spent up to now is      116.1 secs
+
+     total energy              =   -3492.79099429 Ry
+     estimated scf accuracy    <       0.05963140 Ry
+
+     iteration # 14     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.33E-05,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.645E-06 0.000E+00
+
+     total cpu time spent up to now is      121.6 secs
+
+     total energy              =   -3492.79177783 Ry
+     estimated scf accuracy    <       0.04674708 Ry
+
+     iteration # 15     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.33E-05,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.328E-04 0.000E+00
+
+     total cpu time spent up to now is      127.2 secs
+
+     total energy              =   -3492.78820457 Ry
+     estimated scf accuracy    <       0.04561085 Ry
+
+     iteration # 16     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.33E-05,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.005E-04 0.000E+00
+
+     total cpu time spent up to now is      134.8 secs
+
+     total energy              =   -3492.78755315 Ry
+     estimated scf accuracy    <       0.03861931 Ry
+
+     iteration # 17     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.13E-05,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.726E-06 0.000E+00
+
+     total cpu time spent up to now is      143.4 secs
+
+     total energy              =   -3492.78647992 Ry
+     estimated scf accuracy    <       0.03648194 Ry
+
+     iteration # 18     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.07E-05,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.309E-05 0.000E+00
+
+     total cpu time spent up to now is      151.8 secs
+
+     total energy              =   -3492.78508974 Ry
+     estimated scf accuracy    <       0.03432187 Ry
+
+     iteration # 19     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.00E-05,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.636E-04 0.000E+00
+
+     total cpu time spent up to now is      158.3 secs
+
+     total energy              =   -3492.78406798 Ry
+     estimated scf accuracy    <       0.03143927 Ry
+
+     iteration # 20     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  9.19E-06,  avg # of iterations =  2.0
+
+     negative rho (up, down):  6.418E-06 0.000E+00
+
+     total cpu time spent up to now is      163.7 secs
+
+     total energy              =   -3492.78306402 Ry
+     estimated scf accuracy    <       0.02894306 Ry
+
+     iteration # 21     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  8.46E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.183E-06 0.000E+00
+
+     total cpu time spent up to now is      169.6 secs
+
+     total energy              =   -3492.78243767 Ry
+     estimated scf accuracy    <       0.02651592 Ry
+
+     iteration # 22     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.75E-06,  avg # of iterations =  2.0
+
+     negative rho (up, down):  4.537E-06 0.000E+00
+
+     total cpu time spent up to now is      177.4 secs
+
+     total energy              =   -3492.78173568 Ry
+     estimated scf accuracy    <       0.02497173 Ry
+
+     iteration # 23     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations = 12.0
+
+     negative rho (up, down):  5.382E-06 0.000E+00
+
+     total cpu time spent up to now is      187.1 secs
+
+     total energy              =   -3492.79067597 Ry
+     estimated scf accuracy    <       0.48801657 Ry
+
+     iteration # 24     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.712E-06 0.000E+00
+
+     total cpu time spent up to now is      193.7 secs
+
+     total energy              =   -3492.79083505 Ry
+     estimated scf accuracy    <       0.48817133 Ry
+
+     iteration # 25     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.797E-06 0.000E+00
+
+     total cpu time spent up to now is      200.3 secs
+
+     total energy              =   -3492.78855661 Ry
+     estimated scf accuracy    <       0.48878672 Ry
+
+     iteration # 26     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.186E-05 0.000E+00
+
+     total cpu time spent up to now is      205.9 secs
+
+     total energy              =   -3492.79333854 Ry
+     estimated scf accuracy    <       0.48179527 Ry
+
+     iteration # 27     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.256E-03 0.000E+00
+
+     total cpu time spent up to now is      212.6 secs
+
+     total energy              =   -3492.81294980 Ry
+     estimated scf accuracy    <       0.49189559 Ry
+
+     iteration # 28     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations = 12.0
+
+     negative rho (up, down):  2.579E-05 0.000E+00
+
+     total cpu time spent up to now is      220.7 secs
+
+     total energy              =   -3492.79139053 Ry
+     estimated scf accuracy    <       0.95476074 Ry
+
+     iteration # 29     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations = 15.0
+
+     negative rho (up, down):  2.533E-05 0.000E+00
+
+     total cpu time spent up to now is      231.7 secs
+
+     total energy              =   -3492.79755974 Ry
+     estimated scf accuracy    <       0.79095064 Ry
+
+     iteration # 30     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.814E-05 0.000E+00
+
+     total cpu time spent up to now is      239.1 secs
+
+     total energy              =   -3492.79719498 Ry
+     estimated scf accuracy    <       0.79066649 Ry
+
+     iteration # 31     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.241E-05 0.000E+00
+
+     total cpu time spent up to now is      244.6 secs
+
+     total energy              =   -3492.79692543 Ry
+     estimated scf accuracy    <       0.78984933 Ry
+
+     iteration # 32     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  7.349E-05 0.000E+00
+
+     total cpu time spent up to now is      249.8 secs
+
+     total energy              =   -3492.79695313 Ry
+     estimated scf accuracy    <       0.78908215 Ry
+
+     iteration # 33     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.277E-05 0.000E+00
+
+     total cpu time spent up to now is      256.2 secs
+
+     total energy              =   -3492.79526162 Ry
+     estimated scf accuracy    <       0.78821665 Ry
+
+     iteration # 34     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  7.590E-05 0.000E+00
+
+     total cpu time spent up to now is      264.0 secs
+
+     total energy              =   -3492.79834193 Ry
+     estimated scf accuracy    <       0.78389468 Ry
+
+     iteration # 35     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.025E-04 0.000E+00
+
+     total cpu time spent up to now is      271.4 secs
+
+     total energy              =   -3492.79623309 Ry
+     estimated scf accuracy    <       0.78957450 Ry
+
+     iteration # 36     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.080E-04 0.000E+00
+
+     total cpu time spent up to now is      277.7 secs
+
+     total energy              =   -3492.79726979 Ry
+     estimated scf accuracy    <       0.78527668 Ry
+
+     iteration # 37     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.722E-05 0.000E+00
+
+     total cpu time spent up to now is      284.4 secs
+
+     total energy              =   -3492.79090592 Ry
+     estimated scf accuracy    <       0.78721864 Ry
+
+     iteration # 38     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  8.683E-05 0.000E+00
+
+     total cpu time spent up to now is      288.4 secs
+
+     total energy              =   -3492.79368666 Ry
+     estimated scf accuracy    <       0.76722684 Ry
+
+     iteration # 39     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.054E-05 0.000E+00
+
+     total cpu time spent up to now is      292.7 secs
+
+     total energy              =   -3492.76123815 Ry
+     estimated scf accuracy    <       0.77111320 Ry
+
+     iteration # 40     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations = 13.0
+
+     negative rho (up, down):  7.962E-06 0.000E+00
+
+     total cpu time spent up to now is      301.2 secs
+
+     total energy              =   -3492.78254249 Ry
+     estimated scf accuracy    <       0.02562667 Ry
+
+     iteration # 41     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  7.30E-06,  avg # of iterations = 17.0
+
+     negative rho (up, down):  1.184E-05 0.000E+00
+
+     total cpu time spent up to now is      309.2 secs
+
+     total energy              =   -3492.79029421 Ry
+     estimated scf accuracy    <       0.48515582 Ry
+
+     iteration # 42     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap

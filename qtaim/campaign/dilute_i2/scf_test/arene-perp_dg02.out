@@ -1,0 +1,4173 @@
+
+     Program PWSCF v.7.5 starts on 20Dec2026 at  9:36:14 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       2 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                     2
+
+     MPI processes distributed on     1 nodes
+     85742 MiB available memory on the printing compute node when the environment starts
+ 
+     Reading input from arene-perp_dg02.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file Y.pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  4S 4P renormalized
+     file I.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  5S renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+ 
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+ 
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        9815    4895   1223              1305987   461613   57675
+ 
+     Using Slab Decomposition
+ 
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      16.8843  a.u.
+     unit-cell volume          =    9667.0372 (a.u.)^3
+     number of atoms/cell      =           74
+     number of atomic types    =            5
+     number of electrons       =       342.00
+     number of Kohn-Sham states=          205
+     kinetic-energy cutoff     =      50.0000  Ry
+     charge density cutoff     =     400.0000  Ry
+     scf convergence threshold =      1.0E-06
+     mixing beta               =       0.2000
+     number of iterations used =           16  local-TF  mixing
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+
+     GPU acceleration is ACTIVE.  1 visible GPUs per MPI rank
+
+
+     celldm(1)=  16.884325  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.081255   0.000000 )  
+               a(3) = (  -0.421113   0.000000   1.857437 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000 -0.000000  0.226717 )  
+               b(2) = (  0.000000  0.924851 -0.000000 )  
+               b(3) = (  0.000000  0.000000  0.538376 )  
+
+
+     PseudoPot. # 1 for C  read from file:
+     /workspace/qe-7.5/pseudo/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5f16ad9a65e90284d1d834d4ab3b0f7d
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for H  read from file:
+     /workspace/qe-7.5/pseudo/H.pbe-kjpaw.UPF
+     MD5 check sum: a225a3f3a1be5237eb8f6a7e61cbb4ee
+     Pseudo is Projector augmented-wave, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso (espresso distribution)
+     Shape of augmentation charge: PSQ
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for O  read from file:
+     /workspace/qe-7.5/pseudo/O.pbe-kjpaw.UPF
+     MD5 check sum: c7f41d994d4e90c1781f5cd713c45011
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso (espresso distribution)
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for Y  read from file:
+     /workspace/qe-7.5/pseudo/Y.pbe-spn-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: d52e8d8ffa9ef5a9f13bb13aaba2e897
+     Pseudo is Projector augmented-wave + core cor, Zval = 11.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.2.2
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1223 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 5 for I  read from file:
+     /workspace/qe-7.5/pseudo/I.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: cd3d296c3308a581e1559a0c8a554cb5
+     Pseudo is Projector augmented-wave + core cor, Zval =  7.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1247 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     C                 4.00    12.01100     C ( 1.00)
+     H                 1.00     1.00800     H ( 1.00)
+     O                 6.00    15.99900     O ( 1.00)
+     Y                11.00    88.90600     Y ( 1.00)
+     I                 7.00   126.90400     I ( 1.00)
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        C      tau(   1) = (   0.3693081   0.0362221   0.0731830  )
+         2        C      tau(   2) = (  -0.0630421   0.0167595   0.9714394  )
+         3        C      tau(   3) = (   0.0050121   0.3740062   0.2769438  )
+         4        C      tau(   4) = (   0.0055325   0.4582360   0.1326210  )
+         5        C      tau(   5) = (   0.1400718   0.4935931   0.0570233  )
+         6        C      tau(   6) = (   0.8693081   0.5044056   0.0731830  )
+         7        C      tau(   7) = (   0.5048814   0.3997401   0.7353592  )
+         8        C      tau(   8) = (   0.3912887   0.4711029   0.8332461  )
+         9        C      tau(   9) = (   0.2388850   0.4864568   0.7860672  )
+        10        C      tau(  10) = (   0.4369579   0.5238682   0.9714394  )
+        11        C      tau(  11) = (   0.7388850   0.0541709   0.7860672  )
+        12        C      tau(  12) = (   0.5050121   0.1666214   0.2769438  )
+        13        C      tau(  13) = (   0.6400718   0.0470346   0.0570233  )
+        14        C      tau(  14) = (   0.5740057   0.9403677   1.1220775  )
+        15        C      tau(  15) = (   0.6875983   1.0117306   1.0241906  )
+        16        C      tau(  16) = (  -0.1599980   1.0270844   1.0713695  )
+        17        C      tau(  17) = (   0.6419291   1.0644959   0.8859973  )
+        18        C      tau(  18) = (   0.5738750   0.7072491   1.5804929  )
+        19        C      tau(  19) = (   0.5733545   0.6230193   1.7248157  )
+        20        C      tau(  20) = (   0.4388152   0.5876623   1.8004134  )
+        21        C      tau(  21) = (  -0.2904211   0.5768497   1.7842537  )
+        22        C      tau(  22) = (   0.5055325   0.0823917   0.1326210  )
+        23        C      tau(  23) = (  -0.1087113   0.0695247   0.8332461  )
+        24        C      tau(  24) = (   0.0048814   0.1408876   0.7353592  )
+        25        C      tau(  25) = (  -0.0611848   1.0342207   1.8004134  )
+        26        C      tau(  26) = (   0.0733545   0.9988637   1.7248157  )
+        27        C      tau(  27) = (   0.0738750   0.9146339   1.5804929  )
+        28        C      tau(  28) = (   0.1419291   0.5573871   0.8859973  )
+        29        C      tau(  29) = (   0.3400020   0.5947985   1.0713695  )
+        30        C      tau(  30) = (   0.1875983   0.6101524   1.0241906  )
+        31        C      tau(  31) = (   0.0740057   0.6815152   1.1220775  )
+        32        C      tau(  32) = (   0.2095789   1.0450333   1.7842537  )
+        33        H      tau(  33) = (   0.2816065   0.0621722   0.1225908  )
+        34        H      tau(  34) = (   0.2972805   1.0190831   1.7348459  )
+        35        H      tau(  35) = (  -0.1901861   0.9392865   1.6791228  )
+        36        H      tau(  36) = (   0.0365833   0.0290858   0.9991152  )
+        37        H      tau(  37) = (   0.7816065   0.4784555   0.1225908  )
+        38        H      tau(  38) = (   0.2690732   0.3986588   0.1783139  )
+        39        H      tau(  39) = (   0.5423037   1.0521695   0.8583215  )
+        40        H      tau(  40) = (   0.7690732   0.1419688   0.1783139  )
+        41        H      tau(  41) = (   0.0423037   0.5697134   0.8583215  )
+        42        H      tau(  42) = (  -0.2027195   0.6027998   1.7348459  )
+        43        H      tau(  43) = (   0.3098139   0.6825965   1.6791228  )
+        44        H      tau(  44) = (   0.5365833   0.5115419   0.9991152  )
+        45        O      tau(  45) = (  -0.0498754   0.9050107   1.5110248  )
+        46        O      tau(  46) = (   0.1121966   0.7563381   1.2372386  )
+        47        O      tau(  47) = (  -0.0640778   0.6595657   1.0977451  )
+        48        O      tau(  48) = (   0.3020482   0.6319937   1.7552777  )
+        49        O      tau(  49) = (  -0.3059235   0.7636906   1.5346142  )
+        50        O      tau(  50) = (   0.4501246   0.7168723   1.5110248  )
+        51        O      tau(  51) = (  -0.1104444   0.9817798   1.2056622  )
+        52        O      tau(  52) = (   0.4359222   0.9623172   1.0977451  )
+        53        O      tau(  53) = (   0.6121966   0.8655449   1.2372386  )
+        54        O      tau(  54) = (   0.3895556   0.6401031   1.2056622  )
+        55        O      tau(  55) = (   0.3848106   0.2230630   0.3228225  )
+        56        O      tau(  56) = (   0.7768388   0.0913661   0.1021590  )
+        57        O      tau(  57) = (   0.1893315   0.4411522   0.6517745  )
+        58        O      tau(  58) = (   0.6429648   0.4216896   0.7596916  )
+        59        O      tau(  59) = (   0.4666904   0.3249172   0.6201981  )
+        60        O      tau(  60) = (   0.2768388   0.4492616   0.1021590  )
+        61        O      tau(  61) = (   0.8848106   0.3175647   0.3228225  )
+        62        O      tau(  62) = (   0.1287624   0.3643830   0.3464119  )
+        63        O      tau(  63) = (   0.6893315   0.0994755   0.6517745  )
+        64        O      tau(  64) = (   0.1429648   0.1189381   0.7596916  )
+        65        O      tau(  65) = (  -0.0333096   0.2157104   0.6201981  )
+        66        O      tau(  66) = (  -0.1979518   0.9898892   1.7552777  )
+        67        O      tau(  67) = (   0.1940765   0.8581923   1.5346142  )
+        68        O      tau(  68) = (   0.6287624   0.1762446   0.3464119  )
+        69        Y      tau(  69) = (  -0.1598088   0.7670750   1.3241109  )
+        70        Y      tau(  70) = (   0.2386958   0.2264473   0.5333258  )
+        71        Y      tau(  71) = (   0.7386958   0.3141804   0.5333258  )
+        72        Y      tau(  72) = (   0.3401912   0.8548080   1.3241109  )
+        73        I      tau(  73) = (  -0.1531076   0.7687317   0.7578497  )
+        74        I      tau(  74) = (  -0.0564128   0.5252988   0.6493207  )
+
+     --------------------------------------------
+     DFT-D3 Dispersion Correction (3-body terms):
+     --------------------------------------------
+       Reference C6 values for interpolation: 
+
+         atom   Coordination number   C6
+         H          0.912             6.05
+         H          0.000            15.18
+         C          0.000            98.23
+         C          0.987            86.49
+         C          1.998            58.72
+         C          2.999            51.56
+         C          3.984            36.41
+         O          0.000            31.01
+         O          0.993            25.63
+         O          1.989            20.74
+         Y          0.000          4731.78
+         Y          1.915          2264.60
+         Y          2.890           902.17
+         I          0.000           703.93
+         I          0.997           717.00
+
+       Values used:
+
+         atom   Coordination number  R0_AB[au]  C6      C8
+         C          3.223            2.750     49.79   1439.93
+         C          3.242            2.750     49.53   1432.49
+         C          3.365            2.750     47.14   1363.44
+         C          3.224            2.750     49.77   1439.36
+         C          3.206            2.750     49.98   1445.60
+         C          3.223            2.750     49.78   1439.73
+         C          3.851            2.750     37.16   1074.69
+         C          3.251            2.750     49.40   1428.61
+         C          3.648            2.750     39.51   1142.60
+         C          3.220            2.750     49.82   1440.84
+         C          3.404            2.750     46.10   1333.22
+         C          3.344            2.750     47.64   1377.91
+         C          3.206            2.750     49.99   1445.68
+         C          3.847            2.750     37.18   1075.41
+         C          3.277            2.750     48.98   1416.51
+         C          3.381            2.750     46.72   1351.12
+         C          3.263            2.750     49.21   1423.35
+         C          3.343            2.750     47.65   1378.11
+         C          3.223            2.750     49.79   1439.89
+         C          3.206            2.750     49.99   1445.67
+         C          3.223            2.750     49.79   1439.93
+         C          3.223            2.750     49.78   1439.86
+         C          3.282            2.750     48.90   1414.17
+         C          3.874            2.750     37.04   1071.30
+         C          3.206            2.750     49.99   1445.70
+         C          3.223            2.750     49.79   1439.90
+         C          3.343            2.750     47.65   1378.11
+         C          3.739            2.750     38.10   1102.06
+         C          3.361            2.750     47.23   1365.89
+         C          3.258            2.750     49.30   1425.79
+         C          3.854            2.750     37.14   1074.19
+         C          3.223            2.750     49.79   1439.94
+         H          1.024            2.062      6.16     74.47
+         H          1.024            2.062      6.16     74.47
+         H          1.050            2.062      6.14     74.25
+         H          1.024            2.062      6.16     74.47
+         H          1.025            2.062      6.16     74.47
+         H          1.050            2.062      6.14     74.25
+         H          1.025            2.062      6.16     74.47
+         H          1.050            2.062      6.14     74.25
+         H          1.736            2.062      6.05     73.18
+         H          1.024            2.062      6.16     74.47
+         H          1.050            2.062      6.14     74.25
+         H          1.024            2.062      6.16     74.47
+         O          2.048            2.345     20.79    419.64
+         O          2.840            2.345     20.74    418.58
+         O          2.034            2.345     20.80    419.76
+         O          2.063            2.345     20.79    419.52
+         O          2.049            2.345     20.79    419.63
+         O          2.048            2.345     20.79    419.64
+         O          2.045            2.345     20.80    419.66
+         O          1.999            2.345     20.82    420.14
+         O          2.840            2.345     20.74    418.58
+         O          2.044            2.345     20.80    419.67
+         O          2.049            2.345     20.79    419.63
+         O          2.063            2.345     20.79    419.52
+         O          2.918            2.345     20.74    418.58
+         O          2.113            2.345     20.77    419.21
+         O          2.841            2.345     20.74    418.58
+         O          2.063            2.345     20.79    419.52
+         O          2.066            2.345     20.79    419.50
+         O          2.065            2.345     20.79    419.50
+         O          2.049            2.345     20.79    419.63
+         O          2.001            2.345     20.82    420.11
+         O          3.095            2.345     20.74    418.58
+         O          2.063            2.345     20.79    419.52
+         O          2.049            2.345     20.79    419.63
+         O          2.049            2.345     20.79    419.63
+         Y          7.210            3.987    902.17 172010.46
+         Y          7.528            3.987    902.17 172010.46
+         Y          8.232            3.987    902.17 172010.46
+         Y          7.196            3.987    902.17 172010.46
+         I          1.450            3.532    716.99  65855.40
+         I          5.098            3.532    717.00  65856.01
+
+         Molecular C6 ( Ry / a.u.^6 ) =    275559.20
+
+
+     number of k points=     1  Marzari-Vanderbilt smearing, width (Ry)=  0.0200
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   2.0000000
+
+     Dense  grid:  1305987 G-vectors     FFT dimensions: ( 108, 120, 216)
+
+     Smooth grid:   461613 G-vectors     FFT dimensions: (  80,  90, 150)
+
+     Estimated max dynamical RAM per process >       7.32 GB
+
+     Check: negative core charge=   -0.000003
+
+     Initial potential from superposition of free atoms
+
+     starting charge     341.9823, renormalised to     342.0000
+     Starting wfcs are  296 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is        5.1 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        8.4 secs
+
+     total energy              =   -3495.01312505 Ry
+     estimated scf accuracy    <      14.31069413 Ry
+
+     iteration #  2     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.18E-03,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       10.6 secs
+
+     total energy              =   -3493.32039593 Ry
+     estimated scf accuracy    <       7.70170909 Ry
+
+     iteration #  3     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.25E-03,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       12.9 secs
+
+     total energy              =   -3492.61483643 Ry
+     estimated scf accuracy    <       2.98184175 Ry
+
+     iteration #  4     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  8.72E-04,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     total cpu time spent up to now is       15.4 secs
+
+     total energy              =   -3492.56528747 Ry
+     estimated scf accuracy    <       0.97191706 Ry
+
+     iteration #  5     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.84E-04,  avg # of iterations = 13.0
+
+     total cpu time spent up to now is       18.8 secs
+
+     total energy              =   -3492.59706300 Ry
+     estimated scf accuracy    <       0.21069036 Ry
+
+     iteration #  6     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  6.16E-05,  avg # of iterations = 12.0
+
+     total cpu time spent up to now is       21.9 secs
+
+     total energy              =   -3492.59943657 Ry
+     estimated scf accuracy    <       0.10899691 Ry
+
+     iteration #  7     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.19E-05,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       24.6 secs
+
+     total energy              =   -3492.58510048 Ry
+     estimated scf accuracy    <       0.07204971 Ry
+
+     iteration #  8     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.11E-05,  avg # of iterations =  5.0
+
+     total cpu time spent up to now is       27.4 secs
+
+     total energy              =   -3492.59175903 Ry
+     estimated scf accuracy    <       0.01416118 Ry
+
+     iteration #  9     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.14E-06,  avg # of iterations = 15.0
+
+     negative rho (up, down):  1.272E-06 0.000E+00
+
+     total cpu time spent up to now is       30.9 secs
+
+     total energy              =   -3492.59170102 Ry
+     estimated scf accuracy    <       0.00687095 Ry
+
+     iteration # 10     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.01E-06,  avg # of iterations =  4.0
+
+     negative rho (up, down):  4.224E-07 0.000E+00
+
+     total cpu time spent up to now is       33.9 secs
+
+     total energy              =   -3492.59215857 Ry
+     estimated scf accuracy    <       0.00286409 Ry
+
+     iteration # 11     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  8.37E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.061E-03 0.000E+00
+
+     total cpu time spent up to now is       36.7 secs
+
+     total energy              =   -3492.59224357 Ry
+     estimated scf accuracy    <       0.00219931 Ry
+
+     iteration # 12     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  6.43E-07,  avg # of iterations = 10.0
+
+     negative rho (up, down):  3.943E-03 0.000E+00
+
+     total cpu time spent up to now is       39.8 secs
+
+     total energy              =   -3492.59226252 Ry
+     estimated scf accuracy    <       0.00113787 Ry
+
+     iteration # 13     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.33E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  3.589E-03 0.000E+00
+
+     total cpu time spent up to now is       42.4 secs
+
+     total energy              =   -3492.59201720 Ry
+     estimated scf accuracy    <       0.00106826 Ry
+
+     iteration # 14     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.12E-07,  avg # of iterations =  4.0
+
+     negative rho (up, down):  5.582E-03 0.000E+00
+
+     total cpu time spent up to now is       45.2 secs
+
+     total energy              =   -3492.59212125 Ry
+     estimated scf accuracy    <       0.00067316 Ry
+
+     iteration # 15     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.97E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  2.227E-04 0.000E+00
+
+     total cpu time spent up to now is       47.5 secs
+
+     total energy              =   -3492.59164871 Ry
+     estimated scf accuracy    <       0.00074898 Ry
+
+     iteration # 16     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.97E-07,  avg # of iterations =  6.0
+
+     negative rho (up, down):  1.634E-04 0.000E+00
+
+     total cpu time spent up to now is       50.5 secs
+
+     total energy              =   -3492.59162160 Ry
+     estimated scf accuracy    <       0.00038825 Ry
+
+     iteration # 17     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.14E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  2.200E-04 0.000E+00
+
+     total cpu time spent up to now is       53.3 secs
+
+     total energy              =   -3492.59136169 Ry
+     estimated scf accuracy    <       0.00035712 Ry
+
+     iteration # 18     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.04E-07,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.045E-04 0.000E+00
+
+     total cpu time spent up to now is       56.0 secs
+
+     total energy              =   -3492.59127425 Ry
+     estimated scf accuracy    <       0.00012843 Ry
+
+     iteration # 19     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  7.416E-05 0.000E+00
+
+     total cpu time spent up to now is       58.3 secs
+
+     total energy              =   -3492.58869410 Ry
+     estimated scf accuracy    <       0.00262519 Ry
+
+     iteration # 20     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.025E-04 0.000E+00
+
+     total cpu time spent up to now is       60.9 secs
+
+     total energy              =   -3492.58874183 Ry
+     estimated scf accuracy    <       0.00261475 Ry
+
+     iteration # 21     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.101E-04 0.000E+00
+
+     total cpu time spent up to now is       63.6 secs
+
+     total energy              =   -3492.58880916 Ry
+     estimated scf accuracy    <       0.00238456 Ry
+
+     iteration # 22     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.711E-04 0.000E+00
+
+     total cpu time spent up to now is       66.1 secs
+
+     total energy              =   -3492.58888760 Ry
+     estimated scf accuracy    <       0.00220284 Ry
+
+     iteration # 23     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.329E-04 0.000E+00
+
+     total cpu time spent up to now is       68.6 secs
+
+     total energy              =   -3492.58893502 Ry
+     estimated scf accuracy    <       0.00201130 Ry
+
+     iteration # 24     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.506E-04 0.000E+00
+
+     total cpu time spent up to now is       71.2 secs
+
+     total energy              =   -3492.58902010 Ry
+     estimated scf accuracy    <       0.00193877 Ry
+
+     iteration # 25     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.306E-04 0.000E+00
+
+     total cpu time spent up to now is       73.9 secs
+
+     total energy              =   -3492.58909863 Ry
+     estimated scf accuracy    <       0.00182692 Ry
+
+     iteration # 26     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.218E-04 0.000E+00
+
+     total cpu time spent up to now is       76.6 secs
+
+     total energy              =   -3492.58916971 Ry
+     estimated scf accuracy    <       0.00173914 Ry
+
+     iteration # 27     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.261E-04 0.000E+00
+
+     total cpu time spent up to now is       79.5 secs
+
+     total energy              =   -3492.58918350 Ry
+     estimated scf accuracy    <       0.00170383 Ry
+
+     iteration # 28     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.518E-04 0.000E+00
+
+     total cpu time spent up to now is       82.2 secs
+
+     total energy              =   -3492.58919095 Ry
+     estimated scf accuracy    <       0.00170161 Ry
+
+     iteration # 29     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.595E-04 0.000E+00
+
+     total cpu time spent up to now is       84.5 secs
+
+     total energy              =   -3492.58917044 Ry
+     estimated scf accuracy    <       0.00170566 Ry
+
+     iteration # 30     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.379E-04 0.000E+00
+
+     total cpu time spent up to now is       87.1 secs
+
+     total energy              =   -3492.58927747 Ry
+     estimated scf accuracy    <       0.00172123 Ry
+
+     iteration # 31     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.352E-04 0.000E+00
+
+     total cpu time spent up to now is       89.6 secs
+
+     total energy              =   -3492.58929586 Ry
+     estimated scf accuracy    <       0.00170627 Ry
+
+     iteration # 32     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.589E-04 0.000E+00
+
+     total cpu time spent up to now is       92.4 secs
+
+     total energy              =   -3492.58935762 Ry
+     estimated scf accuracy    <       0.00171096 Ry
+
+     iteration # 33     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.329E-04 0.000E+00
+
+     total cpu time spent up to now is       95.1 secs
+
+     total energy              =   -3492.58926659 Ry
+     estimated scf accuracy    <       0.00173680 Ry
+
+     iteration # 34     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.710E-04 0.000E+00
+
+     total cpu time spent up to now is       97.5 secs
+
+     total energy              =   -3492.58935176 Ry
+     estimated scf accuracy    <       0.00172939 Ry
+
+     iteration # 35     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  5.309E-06 0.000E+00
+
+     total cpu time spent up to now is       99.9 secs
+
+     total energy              =   -3492.58826286 Ry
+     estimated scf accuracy    <       0.00173527 Ry
+
+     iteration # 36     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations = 15.0
+
+     negative rho (up, down):  1.048E-04 0.000E+00
+
+     total cpu time spent up to now is      103.7 secs
+
+     total energy              =   -3492.59123210 Ry
+     estimated scf accuracy    <       0.00076290 Ry
+
+     iteration # 37     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.322E-04 0.000E+00
+
+     total cpu time spent up to now is      106.9 secs
+
+     total energy              =   -3492.59029246 Ry
+     estimated scf accuracy    <       0.00243781 Ry
+
+     iteration # 38     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.862E-04 0.000E+00
+
+     total cpu time spent up to now is      110.3 secs
+
+     total energy              =   -3492.58961717 Ry
+     estimated scf accuracy    <       0.00250760 Ry
+
+     iteration # 39     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.910E-04 0.000E+00
+
+     total cpu time spent up to now is      113.2 secs
+
+     total energy              =   -3492.58966442 Ry
+     estimated scf accuracy    <       0.00205550 Ry
+
+     iteration # 40     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.733E-04 0.000E+00
+
+     total cpu time spent up to now is      115.8 secs
+
+     total energy              =   -3492.58970432 Ry
+     estimated scf accuracy    <       0.00209561 Ry
+
+     iteration # 41     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.842E-04 0.000E+00
+
+     total cpu time spent up to now is      118.0 secs
+
+     total energy              =   -3492.58958767 Ry
+     estimated scf accuracy    <       0.00214999 Ry
+
+     iteration # 42     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.089E-04 0.000E+00
+
+     total cpu time spent up to now is      120.4 secs
+
+     total energy              =   -3492.58972203 Ry
+     estimated scf accuracy    <       0.00199467 Ry
+
+     iteration # 43     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.615E-04 0.000E+00
+
+     total cpu time spent up to now is      122.7 secs
+
+     total energy              =   -3492.58986797 Ry
+     estimated scf accuracy    <       0.00215793 Ry
+
+     iteration # 44     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.588E-04 0.000E+00
+
+     total cpu time spent up to now is      125.4 secs
+
+     total energy              =   -3492.58985733 Ry
+     estimated scf accuracy    <       0.00242110 Ry
+
+     iteration # 45     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.277E-04 0.000E+00
+
+     total cpu time spent up to now is      127.5 secs
+
+     total energy              =   -3492.58937185 Ry
+     estimated scf accuracy    <       0.00240460 Ry
+
+     iteration # 46     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  3.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.212E-04 0.000E+00
+
+     total cpu time spent up to now is      129.8 secs
+
+     total energy              =   -3492.58943738 Ry
+     estimated scf accuracy    <       0.00179591 Ry
+
+     iteration # 47     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.640E-04 0.000E+00
+
+     total cpu time spent up to now is      131.7 secs
+
+     total energy              =   -3492.58939621 Ry
+     estimated scf accuracy    <       0.00180589 Ry
+
+     iteration # 48     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.575E-04 0.000E+00
+
+     total cpu time spent up to now is      133.7 secs
+
+     total energy              =   -3492.58939678 Ry
+     estimated scf accuracy    <       0.00177409 Ry
+
+     iteration # 49     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.340E-04 0.000E+00
+
+     total cpu time spent up to now is      135.7 secs
+
+     total energy              =   -3492.58942307 Ry
+     estimated scf accuracy    <       0.00177010 Ry
+
+     iteration # 50     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.858E-04 0.000E+00
+
+     total cpu time spent up to now is      137.7 secs
+
+     total energy              =   -3492.58952675 Ry
+     estimated scf accuracy    <       0.00178461 Ry
+
+     iteration # 51     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.721E-04 0.000E+00
+
+     total cpu time spent up to now is      139.7 secs
+
+     total energy              =   -3492.58946633 Ry
+     estimated scf accuracy    <       0.00187022 Ry
+
+     iteration # 52     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.731E-04 0.000E+00
+
+     total cpu time spent up to now is      141.7 secs
+
+     total energy              =   -3492.58946808 Ry
+     estimated scf accuracy    <       0.00182542 Ry
+
+     iteration # 53     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  4.696E-04 0.000E+00
+
+     total cpu time spent up to now is      143.7 secs
+
+     total energy              =   -3492.58892002 Ry
+     estimated scf accuracy    <       0.00182303 Ry
+
+     iteration # 54     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  4.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  6.929E-05 0.000E+00
+
+     total cpu time spent up to now is      146.0 secs
+
+     total energy              =   -3492.58904213 Ry
+     estimated scf accuracy    <       0.00211782 Ry
+
+     iteration # 55     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  5.731E-05 0.000E+00
+
+     total cpu time spent up to now is      148.1 secs
+
+     total energy              =   -3492.59005533 Ry
+     estimated scf accuracy    <       0.00177679 Ry
+
+     iteration # 56     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.449E-04 0.000E+00
+
+     total cpu time spent up to now is      150.5 secs
+
+     total energy              =   -3492.58977262 Ry
+     estimated scf accuracy    <       0.00259292 Ry
+
+     iteration # 57     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  7.310E-05 0.000E+00
+
+     total cpu time spent up to now is      152.6 secs
+
+     total energy              =   -3492.58951168 Ry
+     estimated scf accuracy    <       0.00229287 Ry
+
+     iteration # 58     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.380E-04 0.000E+00
+
+     total cpu time spent up to now is      154.8 secs
+
+     total energy              =   -3492.58884113 Ry
+     estimated scf accuracy    <       0.00191193 Ry
+
+     iteration # 59     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  5.651E-05 0.000E+00
+
+     total cpu time spent up to now is      157.2 secs
+
+     total energy              =   -3492.59026288 Ry
+     estimated scf accuracy    <       0.00233974 Ry
+
+     iteration # 60     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.237E-04 0.000E+00
+
+     total cpu time spent up to now is      159.7 secs
+
+     total energy              =   -3492.58898985 Ry
+     estimated scf accuracy    <       0.00254042 Ry
+
+     iteration # 61     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  9.631E-05 0.000E+00
+
+     total cpu time spent up to now is      162.2 secs
+
+     total energy              =   -3492.58965248 Ry
+     estimated scf accuracy    <       0.00185475 Ry
+
+     iteration # 62     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  4.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  8.434E-05 0.000E+00
+
+     total cpu time spent up to now is      164.5 secs
+
+     total energy              =   -3492.58944416 Ry
+     estimated scf accuracy    <       0.00190713 Ry
+
+     iteration # 63     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  8.637E-05 0.000E+00
+
+     total cpu time spent up to now is      166.6 secs
+
+     total energy              =   -3492.58945168 Ry
+     estimated scf accuracy    <       0.00180964 Ry
+
+     iteration # 64     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  6.489E-05 0.000E+00
+
+     total cpu time spent up to now is      168.6 secs
+
+     total energy              =   -3492.58864723 Ry
+     estimated scf accuracy    <       0.00180968 Ry
+
+     iteration # 65     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.446E-04 0.000E+00
+
+     total cpu time spent up to now is      171.1 secs
+
+     total energy              =   -3492.58966654 Ry
+     estimated scf accuracy    <       0.00336978 Ry
+
+     iteration # 66     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.162E-04 0.000E+00
+
+     total cpu time spent up to now is      173.6 secs
+
+     total energy              =   -3492.58908648 Ry
+     estimated scf accuracy    <       0.00168464 Ry
+
+     iteration # 67     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.046E-04 0.000E+00
+
+     total cpu time spent up to now is      175.7 secs
+
+     total energy              =   -3492.58910973 Ry
+     estimated scf accuracy    <       0.00176793 Ry
+
+     iteration # 68     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  5.880E-05 0.000E+00
+
+     total cpu time spent up to now is      177.7 secs
+
+     total energy              =   -3492.58915882 Ry
+     estimated scf accuracy    <       0.00172905 Ry
+
+     iteration # 69     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  8.115E-05 0.000E+00
+
+     total cpu time spent up to now is      179.7 secs
+
+     total energy              =   -3492.58945755 Ry
+     estimated scf accuracy    <       0.00169392 Ry
+
+     iteration # 70     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  8.635E-05 0.000E+00
+
+     total cpu time spent up to now is      181.8 secs
+
+     total energy              =   -3492.58900955 Ry
+     estimated scf accuracy    <       0.00176457 Ry
+
+     iteration # 71     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  3.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  3.607E-05 0.000E+00
+
+     total cpu time spent up to now is      184.1 secs
+
+     total energy              =   -3492.58924834 Ry
+     estimated scf accuracy    <       0.00188634 Ry
+
+     iteration # 72     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  8.575E-05 0.000E+00
+
+     total cpu time spent up to now is      186.2 secs
+
+     total energy              =   -3492.58983165 Ry
+     estimated scf accuracy    <       0.00166703 Ry
+
+     iteration # 73     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  4.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  6.064E-05 0.000E+00
+
+     total cpu time spent up to now is      188.5 secs
+
+     total energy              =   -3492.58962507 Ry
+     estimated scf accuracy    <       0.00228981 Ry
+
+     iteration # 74     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  8.934E-05 0.000E+00
+
+     total cpu time spent up to now is      190.6 secs
+
+     total energy              =   -3492.58828791 Ry
+     estimated scf accuracy    <       0.00202973 Ry
+
+     iteration # 75     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  8.0
+
+     negative rho (up, down):  1.666E-04 0.000E+00
+
+     total cpu time spent up to now is      193.5 secs
+
+     total energy              =   -3492.59137341 Ry
+     estimated scf accuracy    <       0.00078042 Ry
+
+     iteration # 76     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.722E-04 0.000E+00
+
+     total cpu time spent up to now is      195.9 secs
+
+     total energy              =   -3492.58944985 Ry
+     estimated scf accuracy    <       0.00299297 Ry
+
+     iteration # 77     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.499E-04 0.000E+00
+
+     total cpu time spent up to now is      198.4 secs
+
+     total energy              =   -3492.58908463 Ry
+     estimated scf accuracy    <       0.00165752 Ry
+
+     iteration # 78     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.459E-04 0.000E+00
+
+     total cpu time spent up to now is      200.5 secs
+
+     total energy              =   -3492.58944641 Ry
+     estimated scf accuracy    <       0.00175399 Ry
+
+     iteration # 79     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.446E-04 0.000E+00
+
+     total cpu time spent up to now is      202.6 secs
+
+     total energy              =   -3492.58941558 Ry
+     estimated scf accuracy    <       0.00173408 Ry
+
+     iteration # 80     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.458E-04 0.000E+00
+
+     total cpu time spent up to now is      204.6 secs
+
+     total energy              =   -3492.58944408 Ry
+     estimated scf accuracy    <       0.00174700 Ry
+
+     iteration # 81     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.433E-04 0.000E+00
+
+     total cpu time spent up to now is      206.6 secs
+
+     total energy              =   -3492.58943280 Ry
+     estimated scf accuracy    <       0.00177353 Ry
+
+     iteration # 82     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.512E-04 0.000E+00
+
+     total cpu time spent up to now is      208.6 secs
+
+     total energy              =   -3492.58944259 Ry
+     estimated scf accuracy    <       0.00177229 Ry
+
+     iteration # 83     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.557E-04 0.000E+00
+
+     total cpu time spent up to now is      210.6 secs
+
+     total energy              =   -3492.58921755 Ry
+     estimated scf accuracy    <       0.00178605 Ry
+
+     iteration # 84     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.420E-04 0.000E+00
+
+     total cpu time spent up to now is      212.7 secs
+
+     total energy              =   -3492.58925611 Ry
+     estimated scf accuracy    <       0.00171081 Ry
+
+     iteration # 85     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.454E-04 0.000E+00
+
+     total cpu time spent up to now is      214.7 secs
+
+     total energy              =   -3492.58923123 Ry
+     estimated scf accuracy    <       0.00169053 Ry
+
+     iteration # 86     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.502E-04 0.000E+00
+
+     total cpu time spent up to now is      216.7 secs
+
+     total energy              =   -3492.58928736 Ry
+     estimated scf accuracy    <       0.00169441 Ry
+
+     iteration # 87     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.531E-04 0.000E+00
+
+     total cpu time spent up to now is      218.7 secs
+
+     total energy              =   -3492.58930295 Ry
+     estimated scf accuracy    <       0.00168975 Ry
+
+     iteration # 88     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.565E-04 0.000E+00
+
+     total cpu time spent up to now is      220.6 secs
+
+     total energy              =   -3492.58932817 Ry
+     estimated scf accuracy    <       0.00169691 Ry
+
+     iteration # 89     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.574E-04 0.000E+00
+
+     total cpu time spent up to now is      222.6 secs
+
+     total energy              =   -3492.58932511 Ry
+     estimated scf accuracy    <       0.00170536 Ry
+
+     iteration # 90     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.468E-04 0.000E+00
+
+     total cpu time spent up to now is      224.6 secs
+
+     total energy              =   -3492.58949313 Ry
+     estimated scf accuracy    <       0.00170713 Ry
+
+     iteration # 91     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.443E-04 0.000E+00
+
+     total cpu time spent up to now is      226.7 secs
+
+     total energy              =   -3492.58942691 Ry
+     estimated scf accuracy    <       0.00181899 Ry
+
+     iteration # 92     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  3.298E-04 0.000E+00
+
+     total cpu time spent up to now is      228.7 secs
+
+     total energy              =   -3492.59008904 Ry
+     estimated scf accuracy    <       0.00178397 Ry
+
+     iteration # 93     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  8.647E-05 0.000E+00
+
+     total cpu time spent up to now is      231.1 secs
+
+     total energy              =   -3492.58815009 Ry
+     estimated scf accuracy    <       0.00294902 Ry
+
+     iteration # 94     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  7.0
+
+     negative rho (up, down):  1.288E-04 0.000E+00
+
+     total cpu time spent up to now is      234.0 secs
+
+     total energy              =   -3492.59143951 Ry
+     estimated scf accuracy    <       0.00073088 Ry
+
+     iteration # 95     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  4.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.508E-04 0.000E+00
+
+     total cpu time spent up to now is      236.3 secs
+
+     total energy              =   -3492.58994159 Ry
+     estimated scf accuracy    <       0.00366474 Ry
+
+     iteration # 96     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  7.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.445E-04 0.000E+00
+
+     total cpu time spent up to now is      239.0 secs
+
+     total energy              =   -3492.58959527 Ry
+     estimated scf accuracy    <       0.00176582 Ry
+
+     iteration # 97     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.321E-04 0.000E+00
+
+     total cpu time spent up to now is      241.1 secs
+
+     total energy              =   -3492.58957897 Ry
+     estimated scf accuracy    <       0.00194464 Ry
+
+     iteration # 98     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.209E-04 0.000E+00
+
+     total cpu time spent up to now is      243.1 secs
+
+     total energy              =   -3492.58936604 Ry
+     estimated scf accuracy    <       0.00193620 Ry
+
+     iteration # 99     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.208E-04 0.000E+00
+
+     total cpu time spent up to now is      245.2 secs
+
+     total energy              =   -3492.58923930 Ry
+     estimated scf accuracy    <       0.00175131 Ry
+
+     iteration #100     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.252E-04 0.000E+00
+
+     total cpu time spent up to now is      247.3 secs
+
+     total energy              =   -3492.58951595 Ry
+     estimated scf accuracy    <       0.00170587 Ry
+
+     iteration #101     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.186E-04 0.000E+00
+
+     total cpu time spent up to now is      249.4 secs
+
+     total energy              =   -3492.58966903 Ry
+     estimated scf accuracy    <       0.00182219 Ry
+
+     iteration #102     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.248E-04 0.000E+00
+
+     total cpu time spent up to now is      251.5 secs
+
+     total energy              =   -3492.58945039 Ry
+     estimated scf accuracy    <       0.00204751 Ry
+
+     iteration #103     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.251E-04 0.000E+00
+
+     total cpu time spent up to now is      253.7 secs
+
+     total energy              =   -3492.58944381 Ry
+     estimated scf accuracy    <       0.00182139 Ry
+
+     iteration #104     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.379E-04 0.000E+00
+
+     total cpu time spent up to now is      255.7 secs
+
+     total energy              =   -3492.58952872 Ry
+     estimated scf accuracy    <       0.00180785 Ry
+
+     iteration #105     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.177E-04 0.000E+00
+
+     total cpu time spent up to now is      257.6 secs
+
+     total energy              =   -3492.58946003 Ry
+     estimated scf accuracy    <       0.00187011 Ry
+
+     iteration #106     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.349E-04 0.000E+00
+
+     total cpu time spent up to now is      259.6 secs
+
+     total energy              =   -3492.58949010 Ry
+     estimated scf accuracy    <       0.00181899 Ry
+
+     iteration #107     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.233E-04 0.000E+00
+
+     total cpu time spent up to now is      261.6 secs
+
+     total energy              =   -3492.58971322 Ry
+     estimated scf accuracy    <       0.00183463 Ry
+
+     iteration #108     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.325E-04 0.000E+00
+
+     total cpu time spent up to now is      263.7 secs
+
+     total energy              =   -3492.58934048 Ry
+     estimated scf accuracy    <       0.00212355 Ry
+
+     iteration #109     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.349E-04 0.000E+00
+
+     total cpu time spent up to now is      265.9 secs
+
+     total energy              =   -3492.58942915 Ry
+     estimated scf accuracy    <       0.00175227 Ry
+
+     iteration #110     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.359E-04 0.000E+00
+
+     total cpu time spent up to now is      267.9 secs
+
+     total energy              =   -3492.58939068 Ry
+     estimated scf accuracy    <       0.00177576 Ry
+
+     iteration #111     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.417E-04 0.000E+00
+
+     total cpu time spent up to now is      269.9 secs
+
+     total energy              =   -3492.58861509 Ry
+     estimated scf accuracy    <       0.00175788 Ry
+
+     iteration #112     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.165E-04 0.000E+00
+
+     total cpu time spent up to now is      272.4 secs
+
+     total energy              =   -3492.58956929 Ry
+     estimated scf accuracy    <       0.00350187 Ry
+
+     iteration #113     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.416E-04 0.000E+00
+
+     total cpu time spent up to now is      274.8 secs
+
+     total energy              =   -3492.58889004 Ry
+     estimated scf accuracy    <       0.00165419 Ry
+
+     iteration #114     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  3.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.454E-04 0.000E+00
+
+     total cpu time spent up to now is      277.0 secs
+
+     total energy              =   -3492.58894323 Ry
+     estimated scf accuracy    <       0.00208809 Ry
+
+     iteration #115     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.398E-04 0.000E+00
+
+     total cpu time spent up to now is      279.0 secs
+
+     total energy              =   -3492.58944535 Ry
+     estimated scf accuracy    <       0.00188920 Ry
+
+     iteration #116     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  4.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.441E-04 0.000E+00
+
+     total cpu time spent up to now is      281.3 secs
+
+     total energy              =   -3492.58918209 Ry
+     estimated scf accuracy    <       0.00171297 Ry
+
+     iteration #117     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.235E-04 0.000E+00
+
+     total cpu time spent up to now is      283.4 secs
+
+     total energy              =   -3492.58905062 Ry
+     estimated scf accuracy    <       0.00171065 Ry
+
+     iteration #118     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.454E-04 0.000E+00
+
+     total cpu time spent up to now is      285.5 secs
+
+     total energy              =   -3492.58936432 Ry
+     estimated scf accuracy    <       0.00178676 Ry
+
+     iteration #119     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.130E-04 0.000E+00
+
+     total cpu time spent up to now is      287.6 secs
+
+     total energy              =   -3492.58935037 Ry
+     estimated scf accuracy    <       0.00168711 Ry
+
+     iteration #120     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.268E-04 0.000E+00
+
+     total cpu time spent up to now is      289.6 secs
+
+     total energy              =   -3492.58935310 Ry
+     estimated scf accuracy    <       0.00169976 Ry
+
+     iteration #121     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.252E-04 0.000E+00
+
+     total cpu time spent up to now is      291.6 secs
+
+     total energy              =   -3492.58938250 Ry
+     estimated scf accuracy    <       0.00170994 Ry
+
+     iteration #122     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  8.558E-05 0.000E+00
+
+     total cpu time spent up to now is      293.5 secs
+
+     total energy              =   -3492.59088469 Ry
+     estimated scf accuracy    <       0.00172733 Ry
+
+     iteration #123     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.476E-04 0.000E+00
+
+     total cpu time spent up to now is      296.2 secs
+
+     total energy              =   -3492.58817926 Ry
+     estimated scf accuracy    <       0.00515403 Ry
+
+     iteration #124     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  6.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.486E-04 0.000E+00
+
+     total cpu time spent up to now is      299.0 secs
+
+     total energy              =   -3492.58868878 Ry
+     estimated scf accuracy    <       0.00324418 Ry
+
+     iteration #125     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.467E-04 0.000E+00
+
+     total cpu time spent up to now is      301.1 secs
+
+     total energy              =   -3492.58865023 Ry
+     estimated scf accuracy    <       0.00247522 Ry
+
+     iteration #126     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.579E-04 0.000E+00
+
+     total cpu time spent up to now is      303.1 secs
+
+     total energy              =   -3492.58862475 Ry
+     estimated scf accuracy    <       0.00254404 Ry
+
+     iteration #127     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.565E-04 0.000E+00
+
+     total cpu time spent up to now is      305.1 secs
+
+     total energy              =   -3492.58841036 Ry
+     estimated scf accuracy    <       0.00263602 Ry
+
+     iteration #128     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.544E-04 0.000E+00
+
+     total cpu time spent up to now is      307.2 secs
+
+     total energy              =   -3492.58818139 Ry
+     estimated scf accuracy    <       0.00346197 Ry
+
+     iteration #129     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.580E-04 0.000E+00
+
+     total cpu time spent up to now is      309.3 secs
+
+     total energy              =   -3492.58757600 Ry
+     estimated scf accuracy    <       0.00424296 Ry
+
+     iteration #130     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.621E-04 0.000E+00
+
+     total cpu time spent up to now is      311.6 secs
+
+     total energy              =   -3492.59142581 Ry
+     estimated scf accuracy    <       0.00057851 Ry
+
+     iteration #131     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  3.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.740E-04 0.000E+00
+
+     total cpu time spent up to now is      313.9 secs
+
+     total energy              =   -3492.58842751 Ry
+     estimated scf accuracy    <       0.00388073 Ry
+
+     iteration #132     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.919E-04 0.000E+00
+
+     total cpu time spent up to now is      315.9 secs
+
+     total energy              =   -3492.58843288 Ry
+     estimated scf accuracy    <       0.00329426 Ry
+
+     iteration #133     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.024E-04 0.000E+00
+
+     total cpu time spent up to now is      317.9 secs
+
+     total energy              =   -3492.58864258 Ry
+     estimated scf accuracy    <       0.00325204 Ry
+
+     iteration #134     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.965E-04 0.000E+00
+
+     total cpu time spent up to now is      320.1 secs
+
+     total energy              =   -3492.58872702 Ry
+     estimated scf accuracy    <       0.00259949 Ry
+
+     iteration #135     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.738E-04 0.000E+00
+
+     total cpu time spent up to now is      322.2 secs
+
+     total energy              =   -3492.58880879 Ry
+     estimated scf accuracy    <       0.00232621 Ry
+
+     iteration #136     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.647E-04 0.000E+00
+
+     total cpu time spent up to now is      324.2 secs
+
+     total energy              =   -3492.58889353 Ry
+     estimated scf accuracy    <       0.00211764 Ry
+
+     iteration #137     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.662E-04 0.000E+00
+
+     total cpu time spent up to now is      326.1 secs
+
+     total energy              =   -3492.58890142 Ry
+     estimated scf accuracy    <       0.00194774 Ry
+
+     iteration #138     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.663E-04 0.000E+00
+
+     total cpu time spent up to now is      328.1 secs
+
+     total energy              =   -3492.58890093 Ry
+     estimated scf accuracy    <       0.00193112 Ry
+
+     iteration #139     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.657E-04 0.000E+00
+
+     total cpu time spent up to now is      330.1 secs
+
+     total energy              =   -3492.58889480 Ry
+     estimated scf accuracy    <       0.00194061 Ry
+
+     iteration #140     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.649E-04 0.000E+00
+
+     total cpu time spent up to now is      332.1 secs
+
+     total energy              =   -3492.58895785 Ry
+     estimated scf accuracy    <       0.00195778 Ry
+
+     iteration #141     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.650E-04 0.000E+00
+
+     total cpu time spent up to now is      334.0 secs
+
+     total energy              =   -3492.58900728 Ry
+     estimated scf accuracy    <       0.00185693 Ry
+
+     iteration #142     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.651E-04 0.000E+00
+
+     total cpu time spent up to now is      336.0 secs
+
+     total energy              =   -3492.58901189 Ry
+     estimated scf accuracy    <       0.00179247 Ry
+
+     iteration #143     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.658E-04 0.000E+00
+
+     total cpu time spent up to now is      338.0 secs
+
+     total energy              =   -3492.58899984 Ry
+     estimated scf accuracy    <       0.00178591 Ry
+
+     iteration #144     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.674E-04 0.000E+00
+
+     total cpu time spent up to now is      339.9 secs
+
+     total energy              =   -3492.58898594 Ry
+     estimated scf accuracy    <       0.00180628 Ry
+
+     iteration #145     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.679E-04 0.000E+00
+
+     total cpu time spent up to now is      341.9 secs
+
+     total energy              =   -3492.58900584 Ry
+     estimated scf accuracy    <       0.00182464 Ry
+
+     iteration #146     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.677E-04 0.000E+00
+
+     total cpu time spent up to now is      343.9 secs
+
+     total energy              =   -3492.58898624 Ry
+     estimated scf accuracy    <       0.00179638 Ry
+
+     iteration #147     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.394E-04 0.000E+00
+
+     total cpu time spent up to now is      345.8 secs
+
+     total energy              =   -3492.59166867 Ry
+     estimated scf accuracy    <       0.00182626 Ry
+
+     iteration #148     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  9.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.787E-04 0.000E+00
+
+     total cpu time spent up to now is      348.8 secs
+
+     total energy              =   -3492.58802882 Ry
+     estimated scf accuracy    <       0.00680562 Ry
+
+     iteration #149     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  8.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.842E-04 0.000E+00
+
+     total cpu time spent up to now is      351.9 secs
+
+     total energy              =   -3492.58873427 Ry
+     estimated scf accuracy    <       0.00261364 Ry
+
+     iteration #150     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.774E-04 0.000E+00
+
+     total cpu time spent up to now is      353.9 secs
+
+     total energy              =   -3492.58875117 Ry
+     estimated scf accuracy    <       0.00232375 Ry
+
+     iteration #151     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.771E-04 0.000E+00
+
+     total cpu time spent up to now is      355.8 secs
+
+     total energy              =   -3492.58859359 Ry
+     estimated scf accuracy    <       0.00227004 Ry
+
+     iteration #152     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.642E-04 0.000E+00
+
+     total cpu time spent up to now is      357.9 secs
+
+     total energy              =   -3492.58851021 Ry
+     estimated scf accuracy    <       0.00279958 Ry
+
+     iteration #153     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.619E-04 0.000E+00
+
+     total cpu time spent up to now is      360.0 secs
+
+     total energy              =   -3492.58849782 Ry
+     estimated scf accuracy    <       0.00303810 Ry
+
+     iteration #154     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.603E-04 0.000E+00
+
+     total cpu time spent up to now is      361.9 secs
+
+     total energy              =   -3492.58846244 Ry
+     estimated scf accuracy    <       0.00307505 Ry
+
+     iteration #155     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.609E-04 0.000E+00
+
+     total cpu time spent up to now is      363.9 secs
+
+     total energy              =   -3492.58842866 Ry
+     estimated scf accuracy    <       0.00319302 Ry
+
+     iteration #156     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.677E-04 0.000E+00
+
+     total cpu time spent up to now is      365.9 secs
+
+     total energy              =   -3492.58832561 Ry
+     estimated scf accuracy    <       0.00331666 Ry
+
+     iteration #157     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.784E-04 0.000E+00
+
+     total cpu time spent up to now is      367.9 secs
+
+     total energy              =   -3492.58815166 Ry
+     estimated scf accuracy    <       0.00371102 Ry
+
+     iteration #158     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.76E-08,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.806E-04 0.000E+00
+
+     total cpu time spent up to now is      370.0 secs
+
+     total energy              =   -3492.59116337 Ry
+     estimated scf accuracy    <       0.00012528 Ry
+
+     iteration #159     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.794E-04 0.000E+00
+
+     total cpu time spent up to now is      372.4 secs
+
+     total energy              =   -3492.58914012 Ry
+     estimated scf accuracy    <       0.00169635 Ry
+
+     iteration #160     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.810E-04 0.000E+00
+
+     total cpu time spent up to now is      374.4 secs
+
+     total energy              =   -3492.58913145 Ry
+     estimated scf accuracy    <       0.00167849 Ry
+
+     iteration #161     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.824E-04 0.000E+00
+
+     total cpu time spent up to now is      376.3 secs
+
+     total energy              =   -3492.58913404 Ry
+     estimated scf accuracy    <       0.00169074 Ry
+
+     iteration #162     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.815E-04 0.000E+00
+
+     total cpu time spent up to now is      378.3 secs
+
+     total energy              =   -3492.58908598 Ry
+     estimated scf accuracy    <       0.00169283 Ry
+
+     iteration #163     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.813E-04 0.000E+00
+
+     total cpu time spent up to now is      380.3 secs
+
+     total energy              =   -3492.58911555 Ry
+     estimated scf accuracy    <       0.00173162 Ry
+
+     iteration #164     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.868E-04 0.000E+00
+
+     total cpu time spent up to now is      382.3 secs
+
+     total energy              =   -3492.58916213 Ry
+     estimated scf accuracy    <       0.00170374 Ry
+
+     iteration #165     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.828E-04 0.000E+00
+
+     total cpu time spent up to now is      384.2 secs
+
+     total energy              =   -3492.58929487 Ry
+     estimated scf accuracy    <       0.00168455 Ry
+
+     iteration #166     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.841E-04 0.000E+00
+
+     total cpu time spent up to now is      386.3 secs
+
+     total energy              =   -3492.58914367 Ry
+     estimated scf accuracy    <       0.00167723 Ry
+
+     iteration #167     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.894E-04 0.000E+00
+
+     total cpu time spent up to now is      388.4 secs
+
+     total energy              =   -3492.58909978 Ry
+     estimated scf accuracy    <       0.00171643 Ry
+
+     iteration #168     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.751E-04 0.000E+00
+
+     total cpu time spent up to now is      390.4 secs
+
+     total energy              =   -3492.58922750 Ry
+     estimated scf accuracy    <       0.00173059 Ry
+
+     iteration #169     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.752E-04 0.000E+00
+
+     total cpu time spent up to now is      392.4 secs
+
+     total energy              =   -3492.58924539 Ry
+     estimated scf accuracy    <       0.00166297 Ry
+
+     iteration #170     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.754E-04 0.000E+00
+
+     total cpu time spent up to now is      394.3 secs
+
+     total energy              =   -3492.58923908 Ry
+     estimated scf accuracy    <       0.00166672 Ry
+
+     iteration #171     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.798E-04 0.000E+00
+
+     total cpu time spent up to now is      396.3 secs
+
+     total energy              =   -3492.58926186 Ry
+     estimated scf accuracy    <       0.00167351 Ry
+
+     iteration #172     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.750E-04 0.000E+00
+
+     total cpu time spent up to now is      398.3 secs
+
+     total energy              =   -3492.58922462 Ry
+     estimated scf accuracy    <       0.00168062 Ry
+
+     iteration #173     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.768E-04 0.000E+00
+
+     total cpu time spent up to now is      400.3 secs
+
+     total energy              =   -3492.58923454 Ry
+     estimated scf accuracy    <       0.00168340 Ry
+
+     iteration #174     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.891E-04 0.000E+00
+
+     total cpu time spent up to now is      402.2 secs
+
+     total energy              =   -3492.58955497 Ry
+     estimated scf accuracy    <       0.00167823 Ry
+
+     iteration #175     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  3.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.028E-04 0.000E+00
+
+     total cpu time spent up to now is      404.4 secs
+
+     total energy              =   -3492.59089033 Ry
+     estimated scf accuracy    <       0.00191923 Ry
+
+     iteration #176     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.700E-04 0.000E+00
+
+     total cpu time spent up to now is      407.0 secs
+
+     total energy              =   -3492.58877451 Ry
+     estimated scf accuracy    <       0.00535730 Ry
+
+     iteration #177     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  6.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.703E-04 0.000E+00
+
+     total cpu time spent up to now is      409.7 secs
+
+     total energy              =   -3492.58911497 Ry
+     estimated scf accuracy    <       0.00174970 Ry
+
+     iteration #178     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.717E-04 0.000E+00
+
+     total cpu time spent up to now is      411.7 secs
+
+     total energy              =   -3492.58892658 Ry
+     estimated scf accuracy    <       0.00173366 Ry
+
+     iteration #179     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.727E-04 0.000E+00
+
+     total cpu time spent up to now is      413.9 secs
+
+     total energy              =   -3492.58890572 Ry
+     estimated scf accuracy    <       0.00197033 Ry
+
+     iteration #180     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.624E-04 0.000E+00
+
+     total cpu time spent up to now is      415.8 secs
+
+     total energy              =   -3492.58886477 Ry
+     estimated scf accuracy    <       0.00197531 Ry
+
+     iteration #181     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.608E-04 0.000E+00
+
+     total cpu time spent up to now is      417.8 secs
+
+     total energy              =   -3492.58868476 Ry
+     estimated scf accuracy    <       0.00204541 Ry
+
+     iteration #182     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.584E-04 0.000E+00
+
+     total cpu time spent up to now is      419.9 secs
+
+     total energy              =   -3492.58908369 Ry
+     estimated scf accuracy    <       0.00252696 Ry
+
+     iteration #183     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.614E-04 0.000E+00
+
+     total cpu time spent up to now is      422.1 secs
+
+     total energy              =   -3492.58897850 Ry
+     estimated scf accuracy    <       0.00175010 Ry
+
+     iteration #184     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.525E-04 0.000E+00
+
+     total cpu time spent up to now is      424.0 secs
+
+     total energy              =   -3492.58905233 Ry
+     estimated scf accuracy    <       0.00183355 Ry
+
+     iteration #185     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.581E-04 0.000E+00
+
+     total cpu time spent up to now is      426.0 secs
+
+     total energy              =   -3492.58898779 Ry
+     estimated scf accuracy    <       0.00175089 Ry
+
+     iteration #186     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.563E-04 0.000E+00
+
+     total cpu time spent up to now is      428.0 secs
+
+     total energy              =   -3492.58886517 Ry
+     estimated scf accuracy    <       0.00183786 Ry
+
+     iteration #187     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.565E-04 0.000E+00
+
+     total cpu time spent up to now is      430.1 secs
+
+     total energy              =   -3492.58897570 Ry
+     estimated scf accuracy    <       0.00204448 Ry
+
+     iteration #188     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.574E-04 0.000E+00
+
+     total cpu time spent up to now is      432.0 secs
+
+     total energy              =   -3492.58893534 Ry
+     estimated scf accuracy    <       0.00183529 Ry
+
+     iteration #189     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.537E-04 0.000E+00
+
+     total cpu time spent up to now is      434.0 secs
+
+     total energy              =   -3492.58910856 Ry
+     estimated scf accuracy    <       0.00190534 Ry
+
+     iteration #190     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.422E-04 0.000E+00
+
+     total cpu time spent up to now is      436.1 secs
+
+     total energy              =   -3492.58921262 Ry
+     estimated scf accuracy    <       0.00171243 Ry
+
+     iteration #191     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.223E-04 0.000E+00
+
+     total cpu time spent up to now is      438.2 secs
+
+     total energy              =   -3492.58928768 Ry
+     estimated scf accuracy    <       0.00169071 Ry
+
+     iteration #192     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.237E-04 0.000E+00
+
+     total cpu time spent up to now is      440.3 secs
+
+     total energy              =   -3492.58933756 Ry
+     estimated scf accuracy    <       0.00170900 Ry
+
+     iteration #193     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.285E-04 0.000E+00
+
+     total cpu time spent up to now is      442.3 secs
+
+     total energy              =   -3492.59109084 Ry
+     estimated scf accuracy    <       0.00173140 Ry
+
+     iteration #194     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  7.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.353E-04 0.000E+00
+
+     total cpu time spent up to now is      445.1 secs
+
+     total energy              =   -3492.58839208 Ry
+     estimated scf accuracy    <       0.00591254 Ry
+
+     iteration #195     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  6.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.352E-04 0.000E+00
+
+     total cpu time spent up to now is      447.9 secs
+
+     total energy              =   -3492.58866084 Ry
+     estimated scf accuracy    <       0.00212842 Ry
+
+     iteration #196     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.424E-04 0.000E+00
+
+     total cpu time spent up to now is      450.0 secs
+
+     total energy              =   -3492.58814747 Ry
+     estimated scf accuracy    <       0.00265247 Ry
+
+     iteration #197     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.624E-04 0.000E+00
+
+     total cpu time spent up to now is      452.3 secs
+
+     total energy              =   -3492.59120153 Ry
+     estimated scf accuracy    <       0.00017324 Ry
+
+     iteration #198     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  4.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.590E-04 0.000E+00
+
+     total cpu time spent up to now is      454.7 secs
+
+     total energy              =   -3492.58895857 Ry
+     estimated scf accuracy    <       0.00187654 Ry
+
+     iteration #199     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.553E-04 0.000E+00
+
+     total cpu time spent up to now is      456.6 secs
+
+     total energy              =   -3492.58894901 Ry
+     estimated scf accuracy    <       0.00185012 Ry
+
+     iteration #200     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.585E-04 0.000E+00
+
+     total cpu time spent up to now is      458.6 secs
+
+     total energy              =   -3492.58896074 Ry
+     estimated scf accuracy    <       0.00187559 Ry
+
+     iteration #201     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.556E-04 0.000E+00
+
+     total cpu time spent up to now is      460.6 secs
+
+     total energy              =   -3492.58879551 Ry
+     estimated scf accuracy    <       0.00185924 Ry
+
+     iteration #202     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.612E-04 0.000E+00
+
+     total cpu time spent up to now is      462.7 secs
+
+     total energy              =   -3492.58878758 Ry
+     estimated scf accuracy    <       0.00223015 Ry
+
+     iteration #203     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.600E-04 0.000E+00
+
+     total cpu time spent up to now is      464.7 secs
+
+     total energy              =   -3492.58883849 Ry
+     estimated scf accuracy    <       0.00220986 Ry
+
+     iteration #204     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.570E-04 0.000E+00
+
+     total cpu time spent up to now is      466.7 secs
+
+     total energy              =   -3492.58882222 Ry
+     estimated scf accuracy    <       0.00208043 Ry
+
+     iteration #205     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.574E-04 0.000E+00
+
+     total cpu time spent up to now is      468.6 secs
+
+     total energy              =   -3492.58887778 Ry
+     estimated scf accuracy    <       0.00212265 Ry
+
+     iteration #206     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.600E-04 0.000E+00
+
+     total cpu time spent up to now is      470.6 secs
+
+     total energy              =   -3492.58884817 Ry
+     estimated scf accuracy    <       0.00200309 Ry
+
+     iteration #207     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.596E-04 0.000E+00
+
+     total cpu time spent up to now is      472.6 secs
+
+     total energy              =   -3492.58888038 Ry
+     estimated scf accuracy    <       0.00206720 Ry
+
+     iteration #208     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.598E-04 0.000E+00
+
+     total cpu time spent up to now is      474.5 secs
+
+     total energy              =   -3492.58885035 Ry
+     estimated scf accuracy    <       0.00199468 Ry
+
+     iteration #209     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.592E-04 0.000E+00
+
+     total cpu time spent up to now is      476.5 secs
+
+     total energy              =   -3492.58885809 Ry
+     estimated scf accuracy    <       0.00206289 Ry
+
+     iteration #210     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.603E-04 0.000E+00
+
+     total cpu time spent up to now is      478.5 secs
+
+     total energy              =   -3492.58884433 Ry
+     estimated scf accuracy    <       0.00204185 Ry
+
+     iteration #211     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.613E-04 0.000E+00
+
+     total cpu time spent up to now is      480.4 secs
+
+     total energy              =   -3492.58915897 Ry
+     estimated scf accuracy    <       0.00207130 Ry
+
+     iteration #212     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.636E-04 0.000E+00
+
+     total cpu time spent up to now is      482.6 secs
+
+     total energy              =   -3492.58913517 Ry
+     estimated scf accuracy    <       0.00167907 Ry
+
+     iteration #213     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.633E-04 0.000E+00
+
+     total cpu time spent up to now is      484.6 secs
+
+     total energy              =   -3492.58949325 Ry
+     estimated scf accuracy    <       0.00168553 Ry
+
+     iteration #214     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  4.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.049E-04 0.000E+00
+
+     total cpu time spent up to now is      486.8 secs
+
+     total energy              =   -3492.59205115 Ry
+     estimated scf accuracy    <       0.00179367 Ry
+
+     iteration #215     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  8.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.538E-04 0.000E+00
+
+     total cpu time spent up to now is      489.8 secs
+
+     total energy              =   -3492.58800731 Ry
+     estimated scf accuracy    <       0.00974217 Ry
+
+     iteration #216     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  8.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.660E-04 0.000E+00
+
+     total cpu time spent up to now is      492.9 secs
+
+     total energy              =   -3492.58891683 Ry
+     estimated scf accuracy    <       0.00181790 Ry
+
+     iteration #217     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.702E-04 0.000E+00
+
+     total cpu time spent up to now is      495.0 secs
+
+     total energy              =   -3492.58886705 Ry
+     estimated scf accuracy    <       0.00198873 Ry
+
+     iteration #218     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.696E-04 0.000E+00
+
+     total cpu time spent up to now is      497.0 secs
+
+     total energy              =   -3492.58898756 Ry
+     estimated scf accuracy    <       0.00206997 Ry
+
+     iteration #219     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.683E-04 0.000E+00
+
+     total cpu time spent up to now is      499.0 secs
+
+     total energy              =   -3492.58893095 Ry
+     estimated scf accuracy    <       0.00185054 Ry
+
+     iteration #220     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.580E-04 0.000E+00
+
+     total cpu time spent up to now is      501.0 secs
+
+     total energy              =   -3492.58859637 Ry
+     estimated scf accuracy    <       0.00194703 Ry
+
+     iteration #221     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  3.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.602E-04 0.000E+00
+
+     total cpu time spent up to now is      503.2 secs
+
+     total energy              =   -3492.58812767 Ry
+     estimated scf accuracy    <       0.00297864 Ry
+
+     iteration #222     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.755E-04 0.000E+00
+
+     total cpu time spent up to now is      505.5 secs
+
+     total energy              =   -3492.59122902 Ry
+     estimated scf accuracy    <       0.00016028 Ry
+
+     iteration #223     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  3.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.759E-04 0.000E+00
+
+     total cpu time spent up to now is      507.7 secs
+
+     total energy              =   -3492.58850618 Ry
+     estimated scf accuracy    <       0.00295126 Ry
+
+     iteration #224     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.769E-04 0.000E+00
+
+     total cpu time spent up to now is      509.7 secs
+
+     total energy              =   -3492.58850777 Ry
+     estimated scf accuracy    <       0.00302477 Ry
+
+     iteration #225     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.761E-04 0.000E+00
+
+     total cpu time spent up to now is      511.7 secs
+
+     total energy              =   -3492.58846588 Ry
+     estimated scf accuracy    <       0.00302284 Ry
+
+     iteration #226     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.777E-04 0.000E+00
+
+     total cpu time spent up to now is      513.7 secs
+
+     total energy              =   -3492.58843490 Ry
+     estimated scf accuracy    <       0.00318649 Ry
+
+     iteration #227     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.777E-04 0.000E+00
+
+     total cpu time spent up to now is      515.6 secs
+
+     total energy              =   -3492.58840469 Ry
+     estimated scf accuracy    <       0.00329108 Ry
+
+     iteration #228     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.770E-04 0.000E+00
+
+     total cpu time spent up to now is      517.6 secs
+
+     total energy              =   -3492.58833217 Ry
+     estimated scf accuracy    <       0.00340329 Ry
+
+     iteration #229     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.772E-04 0.000E+00
+
+     total cpu time spent up to now is      519.6 secs
+
+     total energy              =   -3492.58834963 Ry
+     estimated scf accuracy    <       0.00367428 Ry
+
+     iteration #230     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.830E-04 0.000E+00
+
+     total cpu time spent up to now is      521.5 secs
+
+     total energy              =   -3492.58839863 Ry
+     estimated scf accuracy    <       0.00359834 Ry
+
+     iteration #231     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.761E-04 0.000E+00
+
+     total cpu time spent up to now is      523.5 secs
+
+     total energy              =   -3492.58799900 Ry
+     estimated scf accuracy    <       0.00342115 Ry
+
+     iteration #232     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.863E-04 0.000E+00
+
+     total cpu time spent up to now is      525.7 secs
+
+     total energy              =   -3492.59129162 Ry
+     estimated scf accuracy    <       0.00022202 Ry
+
+     iteration #233     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.888E-04 0.000E+00
+
+     total cpu time spent up to now is      527.8 secs
+
+     total energy              =   -3492.58832089 Ry
+     estimated scf accuracy    <       0.00345616 Ry
+
+     iteration #234     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.884E-04 0.000E+00
+
+     total cpu time spent up to now is      529.7 secs
+
+     total energy              =   -3492.58832395 Ry
+     estimated scf accuracy    <       0.00370398 Ry
+
+     iteration #235     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.879E-04 0.000E+00
+
+     total cpu time spent up to now is      531.7 secs
+
+     total energy              =   -3492.58831459 Ry
+     estimated scf accuracy    <       0.00368770 Ry
+
+     iteration #236     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.877E-04 0.000E+00
+
+     total cpu time spent up to now is      533.7 secs
+
+     total energy              =   -3492.58833970 Ry
+     estimated scf accuracy    <       0.00372558 Ry
+
+     iteration #237     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.887E-04 0.000E+00
+
+     total cpu time spent up to now is      535.7 secs
+
+     total energy              =   -3492.58839214 Ry
+     estimated scf accuracy    <       0.00363426 Ry
+
+     iteration #238     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.876E-04 0.000E+00
+
+     total cpu time spent up to now is      537.6 secs
+
+     total energy              =   -3492.58841254 Ry
+     estimated scf accuracy    <       0.00344530 Ry
+
+     iteration #239     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.851E-04 0.000E+00
+
+     total cpu time spent up to now is      539.6 secs
+
+     total energy              =   -3492.58850777 Ry
+     estimated scf accuracy    <       0.00336777 Ry
+
+     iteration #240     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.870E-04 0.000E+00
+
+     total cpu time spent up to now is      541.6 secs
+
+     total energy              =   -3492.58850221 Ry
+     estimated scf accuracy    <       0.00303217 Ry
+
+     iteration #241     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.882E-04 0.000E+00
+
+     total cpu time spent up to now is      543.6 secs
+
+     total energy              =   -3492.58847919 Ry
+     estimated scf accuracy    <       0.00304300 Ry
+
+     iteration #242     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.853E-04 0.000E+00
+
+     total cpu time spent up to now is      545.5 secs
+
+     total energy              =   -3492.58847989 Ry
+     estimated scf accuracy    <       0.00313734 Ry
+
+     iteration #243     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.861E-04 0.000E+00
+
+     total cpu time spent up to now is      547.5 secs
+
+     total energy              =   -3492.58848484 Ry
+     estimated scf accuracy    <       0.00313421 Ry
+
+     iteration #244     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.857E-04 0.000E+00
+
+     total cpu time spent up to now is      549.5 secs
+
+     total energy              =   -3492.58847991 Ry
+     estimated scf accuracy    <       0.00311500 Ry
+
+     iteration #245     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.862E-04 0.000E+00
+
+     total cpu time spent up to now is      551.5 secs
+
+     total energy              =   -3492.58847429 Ry
+     estimated scf accuracy    <       0.00313516 Ry
+
+     iteration #246     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.893E-04 0.000E+00
+
+     total cpu time spent up to now is      553.5 secs
+
+     total energy              =   -3492.58844540 Ry
+     estimated scf accuracy    <       0.00315657 Ry
+
+     iteration #247     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.860E-04 0.000E+00
+
+     total cpu time spent up to now is      555.4 secs
+
+     total energy              =   -3492.58844870 Ry
+     estimated scf accuracy    <       0.00325759 Ry
+
+     iteration #248     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.854E-04 0.000E+00
+
+     total cpu time spent up to now is      557.4 secs
+
+     total energy              =   -3492.58848078 Ry
+     estimated scf accuracy    <       0.00324429 Ry
+
+     iteration #249     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.252E-04 0.000E+00
+
+     total cpu time spent up to now is      559.4 secs
+
+     total energy              =   -3492.59045620 Ry
+     estimated scf accuracy    <       0.00312709 Ry
+
+     iteration #250     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.303E-04 0.000E+00
+
+     total cpu time spent up to now is      562.0 secs
+
+     total energy              =   -3492.59046109 Ry
+     estimated scf accuracy    <       0.00240674 Ry
+
+     iteration #251     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.490E-04 0.000E+00
+
+     total cpu time spent up to now is      564.3 secs
+
+     total energy              =   -3492.58821830 Ry
+     estimated scf accuracy    <       0.00387290 Ry
+
+     iteration #252     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  6.0
+
+     negative rho (up, down):  1.979E-04 0.000E+00
+
+     total cpu time spent up to now is      567.2 secs
+
+     total energy              =   -3492.59166120 Ry
+     estimated scf accuracy    <       0.00020221 Ry
+
+     iteration #253     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  5.0
+
+     negative rho (up, down):  1.956E-04 0.000E+00
+
+     total cpu time spent up to now is      569.6 secs
+
+     total energy              =   -3492.59200585 Ry
+     estimated scf accuracy    <       0.00158666 Ry
+
+     iteration #254     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.973E-04 0.000E+00
+
+     total cpu time spent up to now is      571.7 secs
+
+     total energy              =   -3492.59198928 Ry
+     estimated scf accuracy    <       0.00104680 Ry
+
+     iteration #255     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.966E-04 0.000E+00
+
+     total cpu time spent up to now is      573.7 secs
+
+     total energy              =   -3492.59193925 Ry
+     estimated scf accuracy    <       0.00119616 Ry
+
+     iteration #256     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.954E-04 0.000E+00
+
+     total cpu time spent up to now is      575.7 secs
+
+     total energy              =   -3492.59177218 Ry
+     estimated scf accuracy    <       0.00098274 Ry
+
+     iteration #257     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.943E-04 0.000E+00
+
+     total cpu time spent up to now is      577.8 secs
+
+     total energy              =   -3492.59168204 Ry
+     estimated scf accuracy    <       0.00064450 Ry
+
+     iteration #258     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.941E-04 0.000E+00
+
+     total cpu time spent up to now is      579.7 secs
+
+     total energy              =   -3492.59168427 Ry
+     estimated scf accuracy    <       0.00060469 Ry
+
+     iteration #259     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.942E-04 0.000E+00
+
+     total cpu time spent up to now is      581.7 secs
+
+     total energy              =   -3492.59169209 Ry
+     estimated scf accuracy    <       0.00063708 Ry
+
+     iteration #260     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.937E-04 0.000E+00
+
+     total cpu time spent up to now is      583.7 secs
+
+     total energy              =   -3492.59168970 Ry
+     estimated scf accuracy    <       0.00062437 Ry
+
+     iteration #261     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.946E-04 0.000E+00
+
+     total cpu time spent up to now is      585.6 secs
+
+     total energy              =   -3492.59169537 Ry
+     estimated scf accuracy    <       0.00062734 Ry
+
+     iteration #262     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.956E-04 0.000E+00
+
+     total cpu time spent up to now is      587.6 secs
+
+     total energy              =   -3492.59171305 Ry
+     estimated scf accuracy    <       0.00063805 Ry
+
+     iteration #263     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.944E-04 0.000E+00
+
+     total cpu time spent up to now is      589.6 secs
+
+     total energy              =   -3492.59171436 Ry
+     estimated scf accuracy    <       0.00067687 Ry
+
+     iteration #264     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.982E-04 0.000E+00
+
+     total cpu time spent up to now is      591.5 secs
+
+     total energy              =   -3492.59172998 Ry
+     estimated scf accuracy    <       0.00065062 Ry
+
+     iteration #265     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.977E-04 0.000E+00
+
+     total cpu time spent up to now is      593.5 secs
+
+     total energy              =   -3492.59174144 Ry
+     estimated scf accuracy    <       0.00071527 Ry
+
+     iteration #266     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.893E-04 0.000E+00
+
+     total cpu time spent up to now is      595.5 secs
+
+     total energy              =   -3492.59136882 Ry
+     estimated scf accuracy    <       0.00069272 Ry
+
+     iteration #267     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  5.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  1.953E-04 0.000E+00
+
+     total cpu time spent up to now is      597.9 secs
+
+     total energy              =   -3492.58791533 Ry
+     estimated scf accuracy    <       0.00285882 Ry
+
+     iteration #268     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  4.0
+
+     negative rho (up, down):  1.937E-04 0.000E+00
+
+     total cpu time spent up to now is      600.2 secs
+
+     total energy              =   -3492.59145600 Ry
+     estimated scf accuracy    <       0.00036680 Ry
+
+     iteration #269     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.947E-04 0.000E+00
+
+     total cpu time spent up to now is      602.3 secs
+
+     total energy              =   -3492.59137313 Ry
+     estimated scf accuracy    <       0.00022750 Ry
+
+     iteration #270     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.958E-04 0.000E+00
+
+     total cpu time spent up to now is      604.3 secs
+
+     total energy              =   -3492.59137300 Ry
+     estimated scf accuracy    <       0.00022448 Ry
+
+     iteration #271     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.952E-04 0.000E+00
+
+     total cpu time spent up to now is      606.3 secs
+
+     total energy              =   -3492.59137738 Ry
+     estimated scf accuracy    <       0.00022547 Ry
+
+     iteration #272     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.953E-04 0.000E+00
+
+     total cpu time spent up to now is      608.2 secs
+
+     total energy              =   -3492.59138052 Ry
+     estimated scf accuracy    <       0.00023041 Ry
+
+     iteration #273     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.953E-04 0.000E+00
+
+     total cpu time spent up to now is      610.2 secs
+
+     total energy              =   -3492.59137960 Ry
+     estimated scf accuracy    <       0.00022820 Ry
+
+     iteration #274     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.954E-04 0.000E+00
+
+     total cpu time spent up to now is      612.2 secs
+
+     total energy              =   -3492.59137965 Ry
+     estimated scf accuracy    <       0.00022927 Ry
+
+     iteration #275     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.979E-04 0.000E+00
+
+     total cpu time spent up to now is      614.2 secs
+
+     total energy              =   -3492.59137276 Ry
+     estimated scf accuracy    <       0.00022672 Ry
+
+     iteration #276     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.994E-04 0.000E+00
+
+     total cpu time spent up to now is      616.2 secs
+
+     total energy              =   -3492.59135663 Ry
+     estimated scf accuracy    <       0.00021318 Ry
+
+     iteration #277     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.998E-04 0.000E+00
+
+     total cpu time spent up to now is      618.1 secs
+
+     total energy              =   -3492.59134451 Ry
+     estimated scf accuracy    <       0.00019527 Ry
+
+     iteration #278     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.999E-04 0.000E+00
+
+     total cpu time spent up to now is      620.1 secs
+
+     total energy              =   -3492.59134442 Ry
+     estimated scf accuracy    <       0.00019657 Ry
+
+     iteration #279     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.008E-04 0.000E+00
+
+     total cpu time spent up to now is      622.1 secs
+
+     total energy              =   -3492.59134094 Ry
+     estimated scf accuracy    <       0.00019427 Ry
+
+     iteration #280     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.996E-04 0.000E+00
+
+     total cpu time spent up to now is      624.0 secs
+
+     total energy              =   -3492.59133925 Ry
+     estimated scf accuracy    <       0.00019035 Ry
+
+     iteration #281     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.006E-04 0.000E+00
+
+     total cpu time spent up to now is      626.0 secs
+
+     total energy              =   -3492.59134560 Ry
+     estimated scf accuracy    <       0.00019547 Ry
+
+     iteration #282     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.025E-04 0.000E+00
+
+     total cpu time spent up to now is      628.0 secs
+
+     total energy              =   -3492.59134632 Ry
+     estimated scf accuracy    <       0.00020105 Ry
+
+     iteration #283     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.042E-04 0.000E+00
+
+     total cpu time spent up to now is      629.9 secs
+
+     total energy              =   -3492.59133570 Ry
+     estimated scf accuracy    <       0.00019168 Ry
+
+     iteration #284     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.226E-04 0.000E+00
+
+     total cpu time spent up to now is      631.9 secs
+
+     total energy              =   -3492.59123020 Ry
+     estimated scf accuracy    <       0.00018135 Ry
+
+     iteration #285     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  3.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  2.049E-04 0.000E+00
+
+     total cpu time spent up to now is      634.1 secs
+
+     total energy              =   -3492.58816891 Ry
+     estimated scf accuracy    <       0.00271409 Ry
+
+     iteration #286     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  2.0
+
+     negative rho (up, down):  2.030E-04 0.000E+00
+
+     total cpu time spent up to now is      636.3 secs
+
+     total energy              =   -3492.59129643 Ry
+     estimated scf accuracy    <       0.00014300 Ry
+
+     iteration #287     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.037E-04 0.000E+00
+
+     total cpu time spent up to now is      638.3 secs
+
+     total energy              =   -3492.59130246 Ry
+     estimated scf accuracy    <       0.00015562 Ry
+
+     iteration #288     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.031E-04 0.000E+00
+
+     total cpu time spent up to now is      640.2 secs
+
+     total energy              =   -3492.59130059 Ry
+     estimated scf accuracy    <       0.00015094 Ry
+
+     iteration #289     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.029E-04 0.000E+00
+
+     total cpu time spent up to now is      642.2 secs
+
+     total energy              =   -3492.59131163 Ry
+     estimated scf accuracy    <       0.00016114 Ry
+
+     iteration #290     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.029E-04 0.000E+00
+
+     total cpu time spent up to now is      644.2 secs
+
+     total energy              =   -3492.59131506 Ry
+     estimated scf accuracy    <       0.00016959 Ry
+
+     iteration #291     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.044E-04 0.000E+00
+
+     total cpu time spent up to now is      646.2 secs
+
+     total energy              =   -3492.59129984 Ry
+     estimated scf accuracy    <       0.00016092 Ry
+
+     iteration #292     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.031E-04 0.000E+00
+
+     total cpu time spent up to now is      648.1 secs
+
+     total energy              =   -3492.59128507 Ry
+     estimated scf accuracy    <       0.00014322 Ry
+
+     iteration #293     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.035E-04 0.000E+00
+
+     total cpu time spent up to now is      650.1 secs
+
+     total energy              =   -3492.59128736 Ry
+     estimated scf accuracy    <       0.00014562 Ry
+
+     iteration #294     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.031E-04 0.000E+00
+
+     total cpu time spent up to now is      652.1 secs
+
+     total energy              =   -3492.59128830 Ry
+     estimated scf accuracy    <       0.00014557 Ry
+
+     iteration #295     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.018E-04 0.000E+00
+
+     total cpu time spent up to now is      654.1 secs
+
+     total energy              =   -3492.59129102 Ry
+     estimated scf accuracy    <       0.00014775 Ry
+
+     iteration #296     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.054E-04 0.000E+00
+
+     total cpu time spent up to now is      656.0 secs
+
+     total energy              =   -3492.59128823 Ry
+     estimated scf accuracy    <       0.00015005 Ry
+
+     iteration #297     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.036E-04 0.000E+00
+
+     total cpu time spent up to now is      658.0 secs
+
+     total energy              =   -3492.59127285 Ry
+     estimated scf accuracy    <       0.00013902 Ry
+
+     iteration #298     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.004E-04 0.000E+00
+
+     total cpu time spent up to now is      660.0 secs
+
+     total energy              =   -3492.59127378 Ry
+     estimated scf accuracy    <       0.00012612 Ry
+
+     iteration #299     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.001E-04 0.000E+00
+
+     total cpu time spent up to now is      662.0 secs
+
+     total energy              =   -3492.59131289 Ry
+     estimated scf accuracy    <       0.00016230 Ry
+
+     iteration #300     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.66E-08,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.015E-04 0.000E+00
+
+     total cpu time spent up to now is      664.0 secs
+
+     total energy              =   -3492.59131847 Ry
+     estimated scf accuracy    <       0.00017317 Ry
+
+     End of self-consistent calculation
+
+     convergence NOT achieved after 300 iterations: stopping
+
+     Writing config to output data dir ./tmp_arene-perp_dg02/arene-perp_dg02.save/ :
+     XML data file, charge density distributed wavefunctions
+ 
+     init_run     :      3.61s CPU      4.06s WALL (       1 calls)
+     electrons    :    701.71s CPU    659.39s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :      0.56s CPU      0.62s WALL (       1 calls)
+     potinit      :      1.06s CPU      1.15s WALL (       1 calls)
+     hinit0       :      1.43s CPU      1.39s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :    265.37s CPU    269.88s WALL (     300 calls)
+     sum_band     :     74.38s CPU     75.53s WALL (     300 calls)
+     v_of_rho     :      7.26s CPU      7.62s WALL (     301 calls)
+     newd         :     46.14s CPU     46.60s WALL (     301 calls)
+     PAW_pot      :    221.01s CPU    168.21s WALL (     301 calls)
+     mix_rho      :     59.56s CPU     62.03s WALL (     300 calls)
+     energy_dftd3 :      0.33s CPU      0.37s WALL (       1 calls)
+
+     Called by c_bands:
+     init_us_2    :      1.94s CPU      1.99s WALL (     601 calls)
+     cegterg      :    260.43s CPU    264.91s WALL (     300 calls)
+
+     Called by *egterg:
+     cdiaghg      :     13.34s CPU     13.69s WALL (     944 calls)
+                                       13.68s GPU  (     944 calls)
+     h_psi        :    103.36s CPU    104.94s WALL (     945 calls)
+     s_psi        :     34.16s CPU     34.81s WALL (     945 calls)
+     g_psi        :      0.28s CPU      0.29s WALL (     644 calls)
+
+     Called by h_psi:
+     h_psi:calbec :      0.05s CPU      0.08s WALL (     945 calls)
+     vloc_psi     :     66.68s CPU     67.72s WALL (     945 calls)
+                                       67.71s GPU  (     945 calls)
+     add_vuspsi   :     36.11s CPU     36.62s WALL (     945 calls)
+
+     General routines
+     calbec       :      0.06s CPU      0.09s WALL (    1245 calls)
+     fft          :     11.27s CPU     13.12s WALL (    3913 calls)
+                                        1.76s GPU  (    3612 calls)
+     ffts         :      4.55s CPU     12.28s WALL (   36983 calls)
+                                        7.69s GPU  (   36682 calls)
+     fftw         :      0.21s CPU     66.22s WALL (   21286 calls)
+                                       65.87s GPU  (   21286 calls)
+     interpolate  :     19.65s CPU     20.14s WALL (     301 calls)
+     davcio       :      0.01s CPU      0.18s WALL (      35 calls)
+ 
+     Parallel routines
+ 
+     PWSCF        :  11m46.15s CPU  11m 4.99s WALL
+
+ 
+   This run was terminated on:   9:47:19  20Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+Warning: ieee_invalid is signaling
+Warning: ieee_divide_by_zero is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP

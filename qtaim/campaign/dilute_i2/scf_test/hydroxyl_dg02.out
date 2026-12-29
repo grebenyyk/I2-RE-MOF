@@ -1,0 +1,3717 @@
+
+     Program PWSCF v.7.5 starts on 20Dec2026 at  9:23:52 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       2 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                     2
+
+     MPI processes distributed on     1 nodes
+     86411 MiB available memory on the printing compute node when the environment starts
+ 
+     Reading input from hydroxyl_dg02.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file Y.pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  4S 4P renormalized
+     file I.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  5S renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+ 
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+ 
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        9815    4895   1223              1305987   461613   57675
+ 
+     Using Slab Decomposition
+ 
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      16.8843  a.u.
+     unit-cell volume          =    9667.0372 (a.u.)^3
+     number of atoms/cell      =           74
+     number of atomic types    =            5
+     number of electrons       =       342.00
+     number of Kohn-Sham states=          205
+     kinetic-energy cutoff     =      50.0000  Ry
+     charge density cutoff     =     400.0000  Ry
+     scf convergence threshold =      1.0E-06
+     mixing beta               =       0.2000
+     number of iterations used =           16  local-TF  mixing
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+
+     GPU acceleration is ACTIVE.  1 visible GPUs per MPI rank
+
+
+     celldm(1)=  16.884325  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.081255   0.000000 )  
+               a(3) = (  -0.421113   0.000000   1.857437 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000 -0.000000  0.226717 )  
+               b(2) = (  0.000000  0.924851 -0.000000 )  
+               b(3) = (  0.000000  0.000000  0.538376 )  
+
+
+     PseudoPot. # 1 for C  read from file:
+     /workspace/qe-7.5/pseudo/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5f16ad9a65e90284d1d834d4ab3b0f7d
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for H  read from file:
+     /workspace/qe-7.5/pseudo/H.pbe-kjpaw.UPF
+     MD5 check sum: a225a3f3a1be5237eb8f6a7e61cbb4ee
+     Pseudo is Projector augmented-wave, Zval =  1.0
+     Generated using "atomic" code by A. Dal Corso (espresso distribution)
+     Shape of augmentation charge: PSQ
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for O  read from file:
+     /workspace/qe-7.5/pseudo/O.pbe-kjpaw.UPF
+     MD5 check sum: c7f41d994d4e90c1781f5cd713c45011
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using "atomic" code by A. Dal Corso (espresso distribution)
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 4 for Y  read from file:
+     /workspace/qe-7.5/pseudo/Y.pbe-spn-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: d52e8d8ffa9ef5a9f13bb13aaba2e897
+     Pseudo is Projector augmented-wave + core cor, Zval = 11.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.2.2
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1223 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 5 for I  read from file:
+     /workspace/qe-7.5/pseudo/I.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: cd3d296c3308a581e1559a0c8a554cb5
+     Pseudo is Projector augmented-wave + core cor, Zval =  7.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1247 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     C                 4.00    12.01100     C ( 1.00)
+     H                 1.00     1.00800     H ( 1.00)
+     O                 6.00    15.99900     O ( 1.00)
+     Y                11.00    88.90600     Y ( 1.00)
+     I                 7.00   126.90400     I ( 1.00)
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        C      tau(   1) = (   0.3693081   0.0362221   0.0731830  )
+         2        C      tau(   2) = (  -0.0630421   0.0167595   0.9714394  )
+         3        C      tau(   3) = (   0.0050121   0.3740062   0.2769438  )
+         4        C      tau(   4) = (   0.0055325   0.4582360   0.1326210  )
+         5        C      tau(   5) = (   0.1400718   0.4935931   0.0570233  )
+         6        C      tau(   6) = (   0.8693081   0.5044056   0.0731830  )
+         7        C      tau(   7) = (   0.5048814   0.3997401   0.7353592  )
+         8        C      tau(   8) = (   0.3912887   0.4711029   0.8332461  )
+         9        C      tau(   9) = (   0.2388850   0.4864568   0.7860672  )
+        10        C      tau(  10) = (   0.4369579   0.5238682   0.9714394  )
+        11        C      tau(  11) = (   0.7388850   0.0541709   0.7860672  )
+        12        C      tau(  12) = (   0.5050121   0.1666214   0.2769438  )
+        13        C      tau(  13) = (   0.6400718   0.0470346   0.0570233  )
+        14        C      tau(  14) = (   0.5740057   0.9403677   1.1220775  )
+        15        C      tau(  15) = (   0.6875983   1.0117306   1.0241906  )
+        16        C      tau(  16) = (  -0.1599980   1.0270844   1.0713695  )
+        17        C      tau(  17) = (   0.6419291   1.0644959   0.8859973  )
+        18        C      tau(  18) = (   0.5738750   0.7072491   1.5804929  )
+        19        C      tau(  19) = (   0.5733545   0.6230193   1.7248157  )
+        20        C      tau(  20) = (   0.4388152   0.5876623   1.8004134  )
+        21        C      tau(  21) = (  -0.2904211   0.5768497   1.7842537  )
+        22        C      tau(  22) = (   0.5055325   0.0823917   0.1326210  )
+        23        C      tau(  23) = (  -0.1087113   0.0695247   0.8332461  )
+        24        C      tau(  24) = (   0.0048814   0.1408876   0.7353592  )
+        25        C      tau(  25) = (  -0.0611848   1.0342207   1.8004134  )
+        26        C      tau(  26) = (   0.0733545   0.9988637   1.7248157  )
+        27        C      tau(  27) = (   0.0738750   0.9146339   1.5804929  )
+        28        C      tau(  28) = (   0.1419291   0.5573871   0.8859973  )
+        29        C      tau(  29) = (   0.3400020   0.5947985   1.0713695  )
+        30        C      tau(  30) = (   0.1875983   0.6101524   1.0241906  )
+        31        C      tau(  31) = (   0.0740057   0.6815152   1.1220775  )
+        32        C      tau(  32) = (   0.2095789   1.0450333   1.7842537  )
+        33        H      tau(  33) = (   0.2816065   0.0621722   0.1225908  )
+        34        H      tau(  34) = (   0.2972805   1.0190831   1.7348459  )
+        35        H      tau(  35) = (  -0.1901861   0.9392865   1.6791228  )
+        36        H      tau(  36) = (   0.0365833   0.0290858   0.9991152  )
+        37        H      tau(  37) = (   0.7816065   0.4784555   0.1225908  )
+        38        H      tau(  38) = (   0.2690732   0.3986588   0.1783139  )
+        39        H      tau(  39) = (   0.5423037   1.0521695   0.8583215  )
+        40        H      tau(  40) = (   0.7690732   0.1419688   0.1783139  )
+        41        H      tau(  41) = (   0.0423037   0.5697134   0.8583215  )
+        42        H      tau(  42) = (  -0.2027195   0.6027998   1.7348459  )
+        43        H      tau(  43) = (   0.3098139   0.6825965   1.6791228  )
+        44        H      tau(  44) = (   0.5365833   0.5115419   0.9991152  )
+        45        O      tau(  45) = (  -0.0498754   0.9050107   1.5110248  )
+        46        O      tau(  46) = (   0.1121966   0.7563381   1.2372386  )
+        47        O      tau(  47) = (  -0.0640778   0.6595657   1.0977451  )
+        48        O      tau(  48) = (   0.3020482   0.6319937   1.7552777  )
+        49        O      tau(  49) = (  -0.3059235   0.7636906   1.5346142  )
+        50        O      tau(  50) = (   0.4501246   0.7168723   1.5110248  )
+        51        O      tau(  51) = (  -0.1104444   0.9817798   1.2056622  )
+        52        O      tau(  52) = (   0.4359222   0.9623172   1.0977451  )
+        53        O      tau(  53) = (   0.6121966   0.8655449   1.2372386  )
+        54        O      tau(  54) = (   0.3895556   0.6401031   1.2056622  )
+        55        O      tau(  55) = (   0.3848106   0.2230630   0.3228225  )
+        56        O      tau(  56) = (   0.7768388   0.0913661   0.1021590  )
+        57        O      tau(  57) = (   0.1893315   0.4411522   0.6517745  )
+        58        O      tau(  58) = (   0.6429648   0.4216896   0.7596916  )
+        59        O      tau(  59) = (   0.4666904   0.3249172   0.6201981  )
+        60        O      tau(  60) = (   0.2768388   0.4492616   0.1021590  )
+        61        O      tau(  61) = (   0.8848106   0.3175647   0.3228225  )
+        62        O      tau(  62) = (   0.1287624   0.3643830   0.3464119  )
+        63        O      tau(  63) = (   0.6893315   0.0994755   0.6517745  )
+        64        O      tau(  64) = (   0.1429648   0.1189381   0.7596916  )
+        65        O      tau(  65) = (  -0.0333096   0.2157104   0.6201981  )
+        66        O      tau(  66) = (  -0.1979518   0.9898892   1.7552777  )
+        67        O      tau(  67) = (   0.1940765   0.8581923   1.5346142  )
+        68        O      tau(  68) = (   0.6287624   0.1762446   0.3464119  )
+        69        Y      tau(  69) = (  -0.1598088   0.7670750   1.3241109  )
+        70        Y      tau(  70) = (   0.2386958   0.2264473   0.5333258  )
+        71        Y      tau(  71) = (   0.7386958   0.3141804   0.5333258  )
+        72        Y      tau(  72) = (   0.3401912   0.8548080   1.3241109  )
+        73        I      tau(  73) = (   0.6633263   1.2667558   1.5153756  )
+        74        I      tau(  74) = (   0.3418307   0.1479103   1.4216202  )
+
+     --------------------------------------------
+     DFT-D3 Dispersion Correction (3-body terms):
+     --------------------------------------------
+       Reference C6 values for interpolation: 
+
+         atom   Coordination number   C6
+         H          0.912             6.05
+         H          0.000            15.18
+         C          0.000            98.23
+         C          0.987            86.49
+         C          1.998            58.72
+         C          2.999            51.56
+         C          3.984            36.41
+         O          0.000            31.01
+         O          0.993            25.63
+         O          1.989            20.74
+         Y          0.000          4731.78
+         Y          1.915          2264.60
+         Y          2.890           902.17
+         I          0.000           703.93
+         I          0.997           717.00
+
+       Values used:
+
+         atom   Coordination number  R0_AB[au]  C6      C8
+         C          3.224            2.750     49.77   1439.36
+         C          3.218            2.750     49.84   1441.50
+         C          3.344            2.750     47.64   1377.96
+         C          3.224            2.750     49.77   1439.54
+         C          3.208            2.750     49.96   1445.03
+         C          3.224            2.750     49.78   1439.59
+         C          3.844            2.750     37.20   1075.90
+         C          3.247            2.750     49.46   1430.47
+         C          3.360            2.750     47.26   1366.71
+         C          3.218            2.750     49.84   1441.50
+         C          3.360            2.750     47.25   1366.69
+         C          3.343            2.750     47.65   1378.03
+         C          3.208            2.750     49.96   1445.04
+         C          3.849            2.750     37.17   1075.05
+         C          3.248            2.750     49.44   1429.92
+         C          3.361            2.750     47.22   1365.64
+         C          3.218            2.750     49.84   1441.57
+         C          3.346            2.750     47.59   1376.40
+         C          3.226            2.750     49.75   1438.75
+         C          3.208            2.750     49.97   1445.16
+         C          3.226            2.750     49.74   1438.53
+         C          3.223            2.750     49.78   1439.69
+         C          3.247            2.750     49.46   1430.48
+         C          3.844            2.750     37.20   1075.90
+         C          3.212            2.750     49.92   1443.73
+         C          3.229            2.750     49.71   1437.70
+         C          3.352            2.750     47.44   1371.98
+         C          3.218            2.750     49.85   1441.67
+         C          3.361            2.750     47.24   1366.13
+         C          3.247            2.750     49.46   1430.38
+         C          3.844            2.750     37.20   1075.84
+         C          3.235            2.750     49.62   1435.21
+         H          1.025            2.062      6.16     74.47
+         H          1.028            2.062      6.16     74.44
+         H          1.052            2.062      6.14     74.23
+         H          1.024            2.062      6.16     74.47
+         H          1.024            2.062      6.16     74.47
+         H          1.050            2.062      6.14     74.25
+         H          1.024            2.062      6.16     74.48
+         H          1.050            2.062      6.14     74.25
+         H          1.024            2.062      6.16     74.48
+         H          1.025            2.062      6.16     74.47
+         H          1.050            2.062      6.14     74.25
+         H          1.024            2.062      6.16     74.47
+         O          2.052            2.345     20.79    419.61
+         O          2.840            2.345     20.74    418.58
+         O          1.998            2.345     20.82    420.15
+         O          2.064            2.345     20.79    419.51
+         O          2.051            2.345     20.79    419.61
+         O          2.050            2.345     20.79    419.62
+         O          2.047            2.345     20.79    419.65
+         O          2.004            2.345     20.82    420.08
+         O          2.842            2.345     20.74    418.58
+         O          2.045            2.345     20.80    419.66
+         O          2.049            2.345     20.79    419.63
+         O          2.064            2.345     20.79    419.51
+         O          2.044            2.345     20.80    419.67
+         O          1.998            2.345     20.82    420.15
+         O          2.839            2.345     20.74    418.58
+         O          2.064            2.345     20.79    419.51
+         O          2.049            2.345     20.79    419.63
+         O          2.048            2.345     20.79    419.64
+         O          2.044            2.345     20.80    419.67
+         O          1.998            2.345     20.82    420.15
+         O          2.839            2.345     20.74    418.58
+         O          2.080            2.345     20.78    419.40
+         O          2.058            2.345     20.79    419.56
+         O          2.048            2.345     20.79    419.64
+         Y          7.218            3.987    902.17 172010.46
+         Y          7.195            3.987    902.17 172010.46
+         Y          7.195            3.987    902.17 172010.46
+         Y          7.986            3.987    902.17 172010.46
+         I          1.042            3.532    716.83  65840.41
+         I          1.786            3.532    717.00  65855.96
+
+         Molecular C6 ( Ry / a.u.^6 ) =    277490.50
+
+
+     number of k points=     1  Marzari-Vanderbilt smearing, width (Ry)=  0.0200
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   2.0000000
+
+     Dense  grid:  1305987 G-vectors     FFT dimensions: ( 108, 120, 216)
+
+     Smooth grid:   461613 G-vectors     FFT dimensions: (  80,  90, 150)
+
+     Estimated max dynamical RAM per process >       7.32 GB
+
+     Check: negative core charge=   -0.000003
+
+     Initial potential from superposition of free atoms
+
+     starting charge     341.9823, renormalised to     342.0000
+     Starting wfcs are  296 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is        5.2 secs
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        8.5 secs
+
+     total energy              =   -3495.25732417 Ry
+     estimated scf accuracy    <      13.83322846 Ry
+
+     iteration #  2     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.04E-03,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       10.8 secs
+
+     total energy              =   -3493.36263094 Ry
+     estimated scf accuracy    <       7.73228556 Ry
+
+     iteration #  3     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-03,  avg # of iterations =  1.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     total cpu time spent up to now is       13.2 secs
+
+     total energy              =   -3492.88298403 Ry
+     estimated scf accuracy    <       2.77034079 Ry
+
+     iteration #  4     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  8.10E-04,  avg # of iterations =  2.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     total cpu time spent up to now is       15.7 secs
+
+     total energy              =   -3492.77685674 Ry
+     estimated scf accuracy    <       1.23784678 Ry
+
+     iteration #  5     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.62E-04,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       18.3 secs
+
+     total energy              =   -3492.75469701 Ry
+     estimated scf accuracy    <       0.33174900 Ry
+
+     iteration #  6     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  9.70E-05,  avg # of iterations = 12.0
+
+     total cpu time spent up to now is       21.3 secs
+
+     total energy              =   -3492.80342584 Ry
+     estimated scf accuracy    <       0.42988016 Ry
+
+     iteration #  7     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  9.70E-05,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       23.9 secs
+
+     total energy              =   -3492.77237950 Ry
+     estimated scf accuracy    <       0.19440666 Ry
+
+     iteration #  8     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  5.68E-05,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       26.3 secs
+
+     total energy              =   -3492.78009121 Ry
+     estimated scf accuracy    <       0.10832747 Ry
+
+     iteration #  9     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.17E-05,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       28.8 secs
+
+     total energy              =   -3492.77600728 Ry
+     estimated scf accuracy    <       0.07204208 Ry
+
+     iteration # 10     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.11E-05,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       31.2 secs
+
+     total energy              =   -3492.77818005 Ry
+     estimated scf accuracy    <       0.00858765 Ry
+
+     iteration # 11     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations = 12.0
+
+     negative rho (up, down):  5.575E-08 0.000E+00
+
+     total cpu time spent up to now is       34.5 secs
+
+     total energy              =   -3492.77789036 Ry
+     estimated scf accuracy    <       0.07201912 Ry
+
+     iteration # 12     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.035E-04 0.000E+00
+
+     total cpu time spent up to now is       37.1 secs
+
+     total energy              =   -3492.77907774 Ry
+     estimated scf accuracy    <       0.01018585 Ry
+
+     iteration # 13     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.346E-04 0.000E+00
+
+     total cpu time spent up to now is       39.8 secs
+
+     total energy              =   -3492.77920203 Ry
+     estimated scf accuracy    <       0.01783882 Ry
+
+     iteration # 14     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations =  4.0
+
+     negative rho (up, down):  2.706E-03 0.000E+00
+
+     total cpu time spent up to now is       42.7 secs
+
+     total energy              =   -3492.77862851 Ry
+     estimated scf accuracy    <       0.01881669 Ry
+
+     iteration # 15     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations = 10.0
+
+     negative rho (up, down):  3.496E-03 0.000E+00
+
+     total cpu time spent up to now is       45.9 secs
+
+     total energy              =   -3492.77873807 Ry
+     estimated scf accuracy    <       0.01347360 Ry
+
+     iteration # 16     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.721E-03 0.000E+00
+
+     total cpu time spent up to now is       48.3 secs
+
+     total energy              =   -3492.77877436 Ry
+     estimated scf accuracy    <       0.01651222 Ry
+
+     iteration # 17     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.416E-03 0.000E+00
+
+     total cpu time spent up to now is       50.8 secs
+
+     total energy              =   -3492.77877961 Ry
+     estimated scf accuracy    <       0.01643909 Ry
+
+     iteration # 18     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.014E-03 0.000E+00
+
+     total cpu time spent up to now is       53.2 secs
+
+     total energy              =   -3492.77861971 Ry
+     estimated scf accuracy    <       0.01335721 Ry
+
+     iteration # 19     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.51E-06,  avg # of iterations =  3.0
+
+     negative rho (up, down):  6.063E-03 0.000E+00
+
+     total cpu time spent up to now is       55.7 secs
+
+     total energy              =   -3492.77886504 Ry
+     estimated scf accuracy    <       0.00172560 Ry
+
+     iteration # 20     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  5.05E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.010E-03 0.000E+00
+
+     total cpu time spent up to now is       58.1 secs
+
+     total energy              =   -3492.77891828 Ry
+     estimated scf accuracy    <       0.00167951 Ry
+
+     iteration # 21     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.91E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.411E-03 0.000E+00
+
+     total cpu time spent up to now is       60.7 secs
+
+     total energy              =   -3492.77924542 Ry
+     estimated scf accuracy    <       0.00165216 Ry
+
+     iteration # 22     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  3.043E-03 0.000E+00
+
+     total cpu time spent up to now is       63.2 secs
+
+     total energy              =   -3492.77920653 Ry
+     estimated scf accuracy    <       0.00320242 Ry
+
+     iteration # 23     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.637E-03 0.000E+00
+
+     total cpu time spent up to now is       65.6 secs
+
+     total energy              =   -3492.77913494 Ry
+     estimated scf accuracy    <       0.00532528 Ry
+
+     iteration # 24     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.118E-03 0.000E+00
+
+     total cpu time spent up to now is       68.1 secs
+
+     total energy              =   -3492.77866272 Ry
+     estimated scf accuracy    <       0.00539095 Ry
+
+     iteration # 25     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.850E-03 0.000E+00
+
+     total cpu time spent up to now is       71.0 secs
+
+     total energy              =   -3492.77806512 Ry
+     estimated scf accuracy    <       0.00307375 Ry
+
+     iteration # 26     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.181E-03 0.000E+00
+
+     total cpu time spent up to now is       73.6 secs
+
+     total energy              =   -3492.77760663 Ry
+     estimated scf accuracy    <       0.00542849 Ry
+
+     iteration # 27     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.131E-03 0.000E+00
+
+     total cpu time spent up to now is       76.3 secs
+
+     total energy              =   -3492.77783630 Ry
+     estimated scf accuracy    <       0.00400996 Ry
+
+     iteration # 28     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.024E-03 0.000E+00
+
+     total cpu time spent up to now is       79.0 secs
+
+     total energy              =   -3492.77779089 Ry
+     estimated scf accuracy    <       0.00337334 Ry
+
+     iteration # 29     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.306E-03 0.000E+00
+
+     total cpu time spent up to now is       81.5 secs
+
+     total energy              =   -3492.77779609 Ry
+     estimated scf accuracy    <       0.00356514 Ry
+
+     iteration # 30     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.335E-04 0.000E+00
+
+     total cpu time spent up to now is       84.1 secs
+
+     total energy              =   -3492.77736203 Ry
+     estimated scf accuracy    <       0.00316241 Ry
+
+     iteration # 31     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.832E-04 0.000E+00
+
+     total cpu time spent up to now is       86.5 secs
+
+     total energy              =   -3492.77752458 Ry
+     estimated scf accuracy    <       0.00445608 Ry
+
+     iteration # 32     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.319E-04 0.000E+00
+
+     total cpu time spent up to now is       88.8 secs
+
+     total energy              =   -3492.77732557 Ry
+     estimated scf accuracy    <       0.00390360 Ry
+
+     iteration # 33     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.309E-04 0.000E+00
+
+     total cpu time spent up to now is       91.3 secs
+
+     total energy              =   -3492.77744608 Ry
+     estimated scf accuracy    <       0.00442889 Ry
+
+     iteration # 34     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.633E-05 0.000E+00
+
+     total cpu time spent up to now is       93.9 secs
+
+     total energy              =   -3492.77767203 Ry
+     estimated scf accuracy    <       0.00413170 Ry
+
+     iteration # 35     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.481E-05 0.000E+00
+
+     total cpu time spent up to now is       96.6 secs
+
+     total energy              =   -3492.77809081 Ry
+     estimated scf accuracy    <       0.00339476 Ry
+
+     iteration # 36     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.358E-06 0.000E+00
+
+     total cpu time spent up to now is       99.2 secs
+
+     total energy              =   -3492.77806484 Ry
+     estimated scf accuracy    <       0.00203604 Ry
+
+     iteration # 37     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.83E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  4.797E-07 0.000E+00
+
+     total cpu time spent up to now is      101.9 secs
+
+     total energy              =   -3492.77819308 Ry
+     estimated scf accuracy    <       0.00157864 Ry
+
+     iteration # 38     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  4.62E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  9.115E-06 0.000E+00
+
+     total cpu time spent up to now is      104.9 secs
+
+     total energy              =   -3492.77910095 Ry
+     estimated scf accuracy    <       0.00121261 Ry
+
+     iteration # 39     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  3.55E-07,  avg # of iterations = 10.0
+
+     negative rho (up, down):  1.357E-04 0.000E+00
+
+     total cpu time spent up to now is      108.2 secs
+
+     total energy              =   -3492.77927388 Ry
+     estimated scf accuracy    <       0.00077344 Ry
+
+     iteration # 40     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations = 11.0
+
+     negative rho (up, down):  3.208E-05 0.000E+00
+
+     total cpu time spent up to now is      111.6 secs
+
+     total energy              =   -3492.77987507 Ry
+     estimated scf accuracy    <       0.00160418 Ry
+
+     iteration # 41     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  7.0
+
+     negative rho (up, down):  1.063E-04 0.000E+00
+
+     total cpu time spent up to now is      114.5 secs
+
+     total energy              =   -3492.77939730 Ry
+     estimated scf accuracy    <       0.00298181 Ry
+
+     iteration # 42     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  5.518E-05 0.000E+00
+
+     total cpu time spent up to now is      117.1 secs
+
+     total energy              =   -3492.77941960 Ry
+     estimated scf accuracy    <       0.00190408 Ry
+
+     iteration # 43     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  5.012E-05 0.000E+00
+
+     total cpu time spent up to now is      119.6 secs
+
+     total energy              =   -3492.77938846 Ry
+     estimated scf accuracy    <       0.00187721 Ry
+
+     iteration # 44     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  4.123E-05 0.000E+00
+
+     total cpu time spent up to now is      122.0 secs
+
+     total energy              =   -3492.77928795 Ry
+     estimated scf accuracy    <       0.00181103 Ry
+
+     iteration # 45     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.197E-05 0.000E+00
+
+     total cpu time spent up to now is      124.3 secs
+
+     total energy              =   -3492.77906579 Ry
+     estimated scf accuracy    <       0.00159032 Ry
+
+     iteration # 46     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.798E-05 0.000E+00
+
+     total cpu time spent up to now is      127.0 secs
+
+     total energy              =   -3492.77899638 Ry
+     estimated scf accuracy    <       0.00120176 Ry
+
+     iteration # 47     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.597E-05 0.000E+00
+
+     total cpu time spent up to now is      129.3 secs
+
+     total energy              =   -3492.77896811 Ry
+     estimated scf accuracy    <       0.00106854 Ry
+
+     iteration # 48     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.177E-05 0.000E+00
+
+     total cpu time spent up to now is      131.9 secs
+
+     total energy              =   -3492.77903649 Ry
+     estimated scf accuracy    <       0.00101823 Ry
+
+     iteration # 49     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.101E-05 0.000E+00
+
+     total cpu time spent up to now is      134.4 secs
+
+     total energy              =   -3492.77880210 Ry
+     estimated scf accuracy    <       0.00112188 Ry
+
+     iteration # 50     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.209E-05 0.000E+00
+
+     total cpu time spent up to now is      137.0 secs
+
+     total energy              =   -3492.77882204 Ry
+     estimated scf accuracy    <       0.00080614 Ry
+
+     iteration # 51     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.978E-05 0.000E+00
+
+     total cpu time spent up to now is      139.8 secs
+
+     total energy              =   -3492.77882098 Ry
+     estimated scf accuracy    <       0.00081249 Ry
+
+     iteration # 52     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.530E-05 0.000E+00
+
+     total cpu time spent up to now is      142.6 secs
+
+     total energy              =   -3492.77891684 Ry
+     estimated scf accuracy    <       0.00080287 Ry
+
+     iteration # 53     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.583E-05 0.000E+00
+
+     total cpu time spent up to now is      145.3 secs
+
+     total energy              =   -3492.77897427 Ry
+     estimated scf accuracy    <       0.00091081 Ry
+
+     iteration # 54     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  4.052E-05 0.000E+00
+
+     total cpu time spent up to now is      148.0 secs
+
+     total energy              =   -3492.77945642 Ry
+     estimated scf accuracy    <       0.00099893 Ry
+
+     iteration # 55     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  5.357E-05 0.000E+00
+
+     total cpu time spent up to now is      150.8 secs
+
+     total energy              =   -3492.77811896 Ry
+     estimated scf accuracy    <       0.00195199 Ry
+
+     iteration # 56     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  9.0
+
+     negative rho (up, down):  2.635E-05 0.000E+00
+
+     total cpu time spent up to now is      154.0 secs
+
+     total energy              =   -3492.78054258 Ry
+     estimated scf accuracy    <       0.00167505 Ry
+
+     iteration # 57     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  9.0
+
+     negative rho (up, down):  1.508E-05 0.000E+00
+
+     total cpu time spent up to now is      157.0 secs
+
+     total energy              =   -3492.77942427 Ry
+     estimated scf accuracy    <       0.00193053 Ry
+
+     iteration # 58     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.509E-05 0.000E+00
+
+     total cpu time spent up to now is      159.4 secs
+
+     total energy              =   -3492.77939599 Ry
+     estimated scf accuracy    <       0.00185190 Ry
+
+     iteration # 59     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.365E-05 0.000E+00
+
+     total cpu time spent up to now is      161.9 secs
+
+     total energy              =   -3492.77907976 Ry
+     estimated scf accuracy    <       0.00180216 Ry
+
+     iteration # 60     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.537E-05 0.000E+00
+
+     total cpu time spent up to now is      164.6 secs
+
+     total energy              =   -3492.77904766 Ry
+     estimated scf accuracy    <       0.00121950 Ry
+
+     iteration # 61     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  2.426E-05 0.000E+00
+
+     total cpu time spent up to now is      167.3 secs
+
+     total energy              =   -3492.77862957 Ry
+     estimated scf accuracy    <       0.00113273 Ry
+
+     iteration # 62     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  2.26E-07,  avg # of iterations =  8.0
+
+     negative rho (up, down):  5.280E-05 0.000E+00
+
+     total cpu time spent up to now is      170.6 secs
+
+     total energy              =   -3492.77848579 Ry
+     estimated scf accuracy    <       0.00065845 Ry
+
+     iteration # 63     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.93E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  4.356E-05 0.000E+00
+
+     total cpu time spent up to now is      173.5 secs
+
+     total energy              =   -3492.77851306 Ry
+     estimated scf accuracy    <       0.00068475 Ry
+
+     iteration # 64     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.93E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.794E-05 0.000E+00
+
+     total cpu time spent up to now is      176.3 secs
+
+     total energy              =   -3492.77847555 Ry
+     estimated scf accuracy    <       0.00064513 Ry
+
+     iteration # 65     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.89E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  4.759E-05 0.000E+00
+
+     total cpu time spent up to now is      179.1 secs
+
+     total energy              =   -3492.77856388 Ry
+     estimated scf accuracy    <       0.00066904 Ry
+
+     iteration # 66     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.89E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.964E-05 0.000E+00
+
+     total cpu time spent up to now is      181.7 secs
+
+     total energy              =   -3492.77881542 Ry
+     estimated scf accuracy    <       0.00061091 Ry
+
+     iteration # 67     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  6.797E-05 0.000E+00
+
+     total cpu time spent up to now is      184.7 secs
+
+     total energy              =   -3492.77878179 Ry
+     estimated scf accuracy    <       0.00071096 Ry
+
+     iteration # 68     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  4.955E-05 0.000E+00
+
+     total cpu time spent up to now is      187.2 secs
+
+     total energy              =   -3492.77873446 Ry
+     estimated scf accuracy    <       0.00070225 Ry
+
+     iteration # 69     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  4.710E-05 0.000E+00
+
+     total cpu time spent up to now is      189.9 secs
+
+     total energy              =   -3492.77874333 Ry
+     estimated scf accuracy    <       0.00067182 Ry
+
+     iteration # 70     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  5.370E-05 0.000E+00
+
+     total cpu time spent up to now is      192.6 secs
+
+     total energy              =   -3492.77870162 Ry
+     estimated scf accuracy    <       0.00067530 Ry
+
+     iteration # 71     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  5.312E-05 0.000E+00
+
+     total cpu time spent up to now is      195.0 secs
+
+     total energy              =   -3492.77868611 Ry
+     estimated scf accuracy    <       0.00064825 Ry
+
+     iteration # 72     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  5.593E-05 0.000E+00
+
+     total cpu time spent up to now is      197.5 secs
+
+     total energy              =   -3492.77878727 Ry
+     estimated scf accuracy    <       0.00063798 Ry
+
+     iteration # 73     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  8.166E-05 0.000E+00
+
+     total cpu time spent up to now is      199.9 secs
+
+     total energy              =   -3492.77854117 Ry
+     estimated scf accuracy    <       0.00070397 Ry
+
+     iteration # 74     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.322E-04 0.000E+00
+
+     total cpu time spent up to now is      202.5 secs
+
+     total energy              =   -3492.77852257 Ry
+     estimated scf accuracy    <       0.00064840 Ry
+
+     iteration # 75     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  6.061E-05 0.000E+00
+
+     total cpu time spent up to now is      205.0 secs
+
+     total energy              =   -3492.77860122 Ry
+     estimated scf accuracy    <       0.00064314 Ry
+
+     iteration # 76     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.79E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  9.364E-05 0.000E+00
+
+     total cpu time spent up to now is      207.7 secs
+
+     total energy              =   -3492.77834055 Ry
+     estimated scf accuracy    <       0.00060901 Ry
+
+     iteration # 77     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  9.896E-05 0.000E+00
+
+     total cpu time spent up to now is      210.4 secs
+
+     total energy              =   -3492.77856047 Ry
+     estimated scf accuracy    <       0.00100692 Ry
+
+     iteration # 78     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.035E-04 0.000E+00
+
+     total cpu time spent up to now is      213.2 secs
+
+     total energy              =   -3492.77873156 Ry
+     estimated scf accuracy    <       0.00061584 Ry
+
+     iteration # 79     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.037E-04 0.000E+00
+
+     total cpu time spent up to now is      215.7 secs
+
+     total energy              =   -3492.77852702 Ry
+     estimated scf accuracy    <       0.00064425 Ry
+
+     iteration # 80     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  9.451E-05 0.000E+00
+
+     total cpu time spent up to now is      218.3 secs
+
+     total energy              =   -3492.77866466 Ry
+     estimated scf accuracy    <       0.00066009 Ry
+
+     iteration # 81     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.491E-04 0.000E+00
+
+     total cpu time spent up to now is      221.0 secs
+
+     total energy              =   -3492.77831082 Ry
+     estimated scf accuracy    <       0.00060865 Ry
+
+     iteration # 82     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  9.635E-05 0.000E+00
+
+     total cpu time spent up to now is      224.0 secs
+
+     total energy              =   -3492.77830633 Ry
+     estimated scf accuracy    <       0.00131050 Ry
+
+     iteration # 83     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  8.242E-05 0.000E+00
+
+     total cpu time spent up to now is      226.7 secs
+
+     total energy              =   -3492.77825780 Ry
+     estimated scf accuracy    <       0.00092958 Ry
+
+     iteration # 84     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  8.429E-05 0.000E+00
+
+     total cpu time spent up to now is      229.0 secs
+
+     total energy              =   -3492.77826157 Ry
+     estimated scf accuracy    <       0.00101828 Ry
+
+     iteration # 85     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.130E-04 0.000E+00
+
+     total cpu time spent up to now is      231.3 secs
+
+     total energy              =   -3492.77835716 Ry
+     estimated scf accuracy    <       0.00100265 Ry
+
+     iteration # 86     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.505E-04 0.000E+00
+
+     total cpu time spent up to now is      233.6 secs
+
+     total energy              =   -3492.77854553 Ry
+     estimated scf accuracy    <       0.00081384 Ry
+
+     iteration # 87     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.230E-04 0.000E+00
+
+     total cpu time spent up to now is      236.1 secs
+
+     total energy              =   -3492.77848312 Ry
+     estimated scf accuracy    <       0.00062675 Ry
+
+     iteration # 88     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.332E-04 0.000E+00
+
+     total cpu time spent up to now is      238.3 secs
+
+     total energy              =   -3492.77831986 Ry
+     estimated scf accuracy    <       0.00065824 Ry
+
+     iteration # 89     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.173E-04 0.000E+00
+
+     total cpu time spent up to now is      240.8 secs
+
+     total energy              =   -3492.77858153 Ry
+     estimated scf accuracy    <       0.00094998 Ry
+
+     iteration # 90     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  9.089E-05 0.000E+00
+
+     total cpu time spent up to now is      243.4 secs
+
+     total energy              =   -3492.77889031 Ry
+     estimated scf accuracy    <       0.00061103 Ry
+
+     iteration # 91     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.043E-04 0.000E+00
+
+     total cpu time spent up to now is      246.3 secs
+
+     total energy              =   -3492.77860398 Ry
+     estimated scf accuracy    <       0.00078491 Ry
+
+     iteration # 92     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  9.738E-05 0.000E+00
+
+     total cpu time spent up to now is      248.7 secs
+
+     total energy              =   -3492.77850357 Ry
+     estimated scf accuracy    <       0.00064404 Ry
+
+     iteration # 93     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.034E-04 0.000E+00
+
+     total cpu time spent up to now is      251.3 secs
+
+     total energy              =   -3492.77828173 Ry
+     estimated scf accuracy    <       0.00066047 Ry
+
+     iteration # 94     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  9.755E-05 0.000E+00
+
+     total cpu time spent up to now is      254.0 secs
+
+     total energy              =   -3492.77829886 Ry
+     estimated scf accuracy    <       0.00112083 Ry
+
+     iteration # 95     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  9.477E-05 0.000E+00
+
+     total cpu time spent up to now is      256.8 secs
+
+     total energy              =   -3492.77852209 Ry
+     estimated scf accuracy    <       0.00093410 Ry
+
+     iteration # 96     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  9.141E-05 0.000E+00
+
+     total cpu time spent up to now is      259.6 secs
+
+     total energy              =   -3492.77841414 Ry
+     estimated scf accuracy    <       0.00063838 Ry
+
+     iteration # 97     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  8.910E-05 0.000E+00
+
+     total cpu time spent up to now is      262.1 secs
+
+     total energy              =   -3492.77841039 Ry
+     estimated scf accuracy    <       0.00073981 Ry
+
+     iteration # 98     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.242E-04 0.000E+00
+
+     total cpu time spent up to now is      264.9 secs
+
+     total energy              =   -3492.77837763 Ry
+     estimated scf accuracy    <       0.00073372 Ry
+
+     iteration # 99     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.090E-04 0.000E+00
+
+     total cpu time spent up to now is      267.5 secs
+
+     total energy              =   -3492.77843949 Ry
+     estimated scf accuracy    <       0.00078441 Ry
+
+     iteration #100     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.091E-04 0.000E+00
+
+     total cpu time spent up to now is      270.1 secs
+
+     total energy              =   -3492.77837890 Ry
+     estimated scf accuracy    <       0.00069286 Ry
+
+     iteration #101     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.185E-04 0.000E+00
+
+     total cpu time spent up to now is      272.5 secs
+
+     total energy              =   -3492.77845474 Ry
+     estimated scf accuracy    <       0.00078684 Ry
+
+     iteration #102     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.420E-04 0.000E+00
+
+     total cpu time spent up to now is      274.8 secs
+
+     total energy              =   -3492.77850056 Ry
+     estimated scf accuracy    <       0.00067500 Ry
+
+     iteration #103     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.338E-04 0.000E+00
+
+     total cpu time spent up to now is      277.2 secs
+
+     total energy              =   -3492.77859842 Ry
+     estimated scf accuracy    <       0.00064086 Ry
+
+     iteration #104     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.78E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.294E-04 0.000E+00
+
+     total cpu time spent up to now is      279.7 secs
+
+     total energy              =   -3492.77864410 Ry
+     estimated scf accuracy    <       0.00060420 Ry
+
+     iteration #105     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.331E-04 0.000E+00
+
+     total cpu time spent up to now is      282.4 secs
+
+     total energy              =   -3492.77864949 Ry
+     estimated scf accuracy    <       0.00061158 Ry
+
+     iteration #106     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.361E-04 0.000E+00
+
+     total cpu time spent up to now is      285.1 secs
+
+     total energy              =   -3492.77868261 Ry
+     estimated scf accuracy    <       0.00061553 Ry
+
+     iteration #107     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.298E-04 0.000E+00
+
+     total cpu time spent up to now is      287.4 secs
+
+     total energy              =   -3492.77867713 Ry
+     estimated scf accuracy    <       0.00063188 Ry
+
+     iteration #108     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.245E-04 0.000E+00
+
+     total cpu time spent up to now is      289.8 secs
+
+     total energy              =   -3492.77942787 Ry
+     estimated scf accuracy    <       0.00063131 Ry
+
+     iteration #109     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  9.0
+
+     negative rho (up, down):  1.423E-04 0.000E+00
+
+     total cpu time spent up to now is      292.9 secs
+
+     total energy              =   -3492.77859224 Ry
+     estimated scf accuracy    <       0.00182944 Ry
+
+     iteration #110     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  7.0
+
+     negative rho (up, down):  1.392E-04 0.000E+00
+
+     total cpu time spent up to now is      295.9 secs
+
+     total energy              =   -3492.77857222 Ry
+     estimated scf accuracy    <       0.00067144 Ry
+
+     iteration #111     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.393E-04 0.000E+00
+
+     total cpu time spent up to now is      298.3 secs
+
+     total energy              =   -3492.77830176 Ry
+     estimated scf accuracy    <       0.00063176 Ry
+
+     iteration #112     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.545E-04 0.000E+00
+
+     total cpu time spent up to now is      300.9 secs
+
+     total energy              =   -3492.77820925 Ry
+     estimated scf accuracy    <       0.00111051 Ry
+
+     iteration #113     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.362E-04 0.000E+00
+
+     total cpu time spent up to now is      303.2 secs
+
+     total energy              =   -3492.77785427 Ry
+     estimated scf accuracy    <       0.00113854 Ry
+
+     iteration #114     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  9.0
+
+     negative rho (up, down):  1.513E-04 0.000E+00
+
+     total cpu time spent up to now is      306.2 secs
+
+     total energy              =   -3492.77799245 Ry
+     estimated scf accuracy    <       0.00299775 Ry
+
+     iteration #115     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.481E-04 0.000E+00
+
+     total cpu time spent up to now is      308.5 secs
+
+     total energy              =   -3492.77783994 Ry
+     estimated scf accuracy    <       0.00192186 Ry
+
+     iteration #116     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.517E-04 0.000E+00
+
+     total cpu time spent up to now is      310.9 secs
+
+     total energy              =   -3492.77786967 Ry
+     estimated scf accuracy    <       0.00246080 Ry
+
+     iteration #117     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.531E-04 0.000E+00
+
+     total cpu time spent up to now is      313.2 secs
+
+     total energy              =   -3492.77787003 Ry
+     estimated scf accuracy    <       0.00228668 Ry
+
+     iteration #118     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.447E-04 0.000E+00
+
+     total cpu time spent up to now is      315.6 secs
+
+     total energy              =   -3492.77785054 Ry
+     estimated scf accuracy    <       0.00228184 Ry
+
+     iteration #119     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.499E-04 0.000E+00
+
+     total cpu time spent up to now is      318.1 secs
+
+     total energy              =   -3492.77788548 Ry
+     estimated scf accuracy    <       0.00236063 Ry
+
+     iteration #120     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.503E-04 0.000E+00
+
+     total cpu time spent up to now is      320.9 secs
+
+     total energy              =   -3492.77781194 Ry
+     estimated scf accuracy    <       0.00221974 Ry
+
+     iteration #121     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.387E-04 0.000E+00
+
+     total cpu time spent up to now is      323.4 secs
+
+     total energy              =   -3492.77782328 Ry
+     estimated scf accuracy    <       0.00253749 Ry
+
+     iteration #122     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.149E-04 0.000E+00
+
+     total cpu time spent up to now is      325.7 secs
+
+     total energy              =   -3492.77745748 Ry
+     estimated scf accuracy    <       0.00247170 Ry
+
+     iteration #123     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.144E-04 0.000E+00
+
+     total cpu time spent up to now is      328.2 secs
+
+     total energy              =   -3492.77732490 Ry
+     estimated scf accuracy    <       0.00427518 Ry
+
+     iteration #124     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.138E-04 0.000E+00
+
+     total cpu time spent up to now is      330.8 secs
+
+     total energy              =   -3492.77751783 Ry
+     estimated scf accuracy    <       0.00447170 Ry
+
+     iteration #125     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.147E-04 0.000E+00
+
+     total cpu time spent up to now is      333.0 secs
+
+     total energy              =   -3492.77730934 Ry
+     estimated scf accuracy    <       0.00374060 Ry
+
+     iteration #126     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.090E-04 0.000E+00
+
+     total cpu time spent up to now is      335.4 secs
+
+     total energy              =   -3492.78062710 Ry
+     estimated scf accuracy    <       0.00456037 Ry
+
+     iteration #127     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  8.0
+
+     negative rho (up, down):  9.866E-05 0.000E+00
+
+     total cpu time spent up to now is      338.5 secs
+
+     total energy              =   -3492.77852280 Ry
+     estimated scf accuracy    <       0.00071817 Ry
+
+     iteration #128     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.058E-04 0.000E+00
+
+     total cpu time spent up to now is      341.1 secs
+
+     total energy              =   -3492.77838959 Ry
+     estimated scf accuracy    <       0.00066915 Ry
+
+     iteration #129     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.080E-04 0.000E+00
+
+     total cpu time spent up to now is      343.5 secs
+
+     total energy              =   -3492.77890585 Ry
+     estimated scf accuracy    <       0.00078502 Ry
+
+     iteration #130     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.148E-04 0.000E+00
+
+     total cpu time spent up to now is      345.9 secs
+
+     total energy              =   -3492.77866304 Ry
+     estimated scf accuracy    <       0.00068085 Ry
+
+     iteration #131     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.196E-04 0.000E+00
+
+     total cpu time spent up to now is      348.4 secs
+
+     total energy              =   -3492.77863723 Ry
+     estimated scf accuracy    <       0.00063219 Ry
+
+     iteration #132     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.240E-04 0.000E+00
+
+     total cpu time spent up to now is      350.8 secs
+
+     total energy              =   -3492.77849045 Ry
+     estimated scf accuracy    <       0.00062403 Ry
+
+     iteration #133     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  8.286E-05 0.000E+00
+
+     total cpu time spent up to now is      353.6 secs
+
+     total energy              =   -3492.77863194 Ry
+     estimated scf accuracy    <       0.00067183 Ry
+
+     iteration #134     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.77E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  8.330E-05 0.000E+00
+
+     total cpu time spent up to now is      356.2 secs
+
+     total energy              =   -3492.77878120 Ry
+     estimated scf accuracy    <       0.00059366 Ry
+
+     iteration #135     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  7.729E-05 0.000E+00
+
+     total cpu time spent up to now is      358.7 secs
+
+     total energy              =   -3492.77841489 Ry
+     estimated scf accuracy    <       0.00068817 Ry
+
+     iteration #136     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  8.143E-05 0.000E+00
+
+     total cpu time spent up to now is      361.6 secs
+
+     total energy              =   -3492.77840641 Ry
+     estimated scf accuracy    <       0.00087457 Ry
+
+     iteration #137     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  7.981E-05 0.000E+00
+
+     total cpu time spent up to now is      364.3 secs
+
+     total energy              =   -3492.77839207 Ry
+     estimated scf accuracy    <       0.00074002 Ry
+
+     iteration #138     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  9.515E-05 0.000E+00
+
+     total cpu time spent up to now is      367.0 secs
+
+     total energy              =   -3492.77831752 Ry
+     estimated scf accuracy    <       0.00075812 Ry
+
+     iteration #139     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  7.476E-05 0.000E+00
+
+     total cpu time spent up to now is      369.7 secs
+
+     total energy              =   -3492.77846013 Ry
+     estimated scf accuracy    <       0.00089595 Ry
+
+     iteration #140     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  7.365E-05 0.000E+00
+
+     total cpu time spent up to now is      372.2 secs
+
+     total energy              =   -3492.77852604 Ry
+     estimated scf accuracy    <       0.00067554 Ry
+
+     iteration #141     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  7.436E-05 0.000E+00
+
+     total cpu time spent up to now is      374.6 secs
+
+     total energy              =   -3492.77847870 Ry
+     estimated scf accuracy    <       0.00062253 Ry
+
+     iteration #142     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  7.362E-05 0.000E+00
+
+     total cpu time spent up to now is      377.2 secs
+
+     total energy              =   -3492.77846606 Ry
+     estimated scf accuracy    <       0.00065961 Ry
+
+     iteration #143     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  9.944E-05 0.000E+00
+
+     total cpu time spent up to now is      379.8 secs
+
+     total energy              =   -3492.77861015 Ry
+     estimated scf accuracy    <       0.00066698 Ry
+
+     iteration #144     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.076E-04 0.000E+00
+
+     total cpu time spent up to now is      382.3 secs
+
+     total energy              =   -3492.77855961 Ry
+     estimated scf accuracy    <       0.00059401 Ry
+
+     iteration #145     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.119E-04 0.000E+00
+
+     total cpu time spent up to now is      384.9 secs
+
+     total energy              =   -3492.77874328 Ry
+     estimated scf accuracy    <       0.00060935 Ry
+
+     iteration #146     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.241E-04 0.000E+00
+
+     total cpu time spent up to now is      387.7 secs
+
+     total energy              =   -3492.77831572 Ry
+     estimated scf accuracy    <       0.00064608 Ry
+
+     iteration #147     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.072E-04 0.000E+00
+
+     total cpu time spent up to now is      390.4 secs
+
+     total energy              =   -3492.77898296 Ry
+     estimated scf accuracy    <       0.00141562 Ry
+
+     iteration #148     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.179E-04 0.000E+00
+
+     total cpu time spent up to now is      393.2 secs
+
+     total energy              =   -3492.77887974 Ry
+     estimated scf accuracy    <       0.00060300 Ry
+
+     iteration #149     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.243E-04 0.000E+00
+
+     total cpu time spent up to now is      396.0 secs
+
+     total energy              =   -3492.77933438 Ry
+     estimated scf accuracy    <       0.00079656 Ry
+
+     iteration #150     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations = 10.0
+
+     negative rho (up, down):  1.108E-04 0.000E+00
+
+     total cpu time spent up to now is      399.3 secs
+
+     total energy              =   -3492.77925806 Ry
+     estimated scf accuracy    <       0.00165858 Ry
+
+     iteration #151     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.032E-04 0.000E+00
+
+     total cpu time spent up to now is      402.0 secs
+
+     total energy              =   -3492.77924813 Ry
+     estimated scf accuracy    <       0.00148180 Ry
+
+     iteration #152     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.053E-04 0.000E+00
+
+     total cpu time spent up to now is      404.8 secs
+
+     total energy              =   -3492.77915189 Ry
+     estimated scf accuracy    <       0.00146283 Ry
+
+     iteration #153     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.215E-04 0.000E+00
+
+     total cpu time spent up to now is      407.2 secs
+
+     total energy              =   -3492.77857146 Ry
+     estimated scf accuracy    <       0.00128614 Ry
+
+     iteration #154     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  8.0
+
+     negative rho (up, down):  1.158E-04 0.000E+00
+
+     total cpu time spent up to now is      410.2 secs
+
+     total energy              =   -3492.77822125 Ry
+     estimated scf accuracy    <       0.00064058 Ry
+
+     iteration #155     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  9.0
+
+     negative rho (up, down):  1.025E-04 0.000E+00
+
+     total cpu time spent up to now is      413.2 secs
+
+     total energy              =   -3492.77804564 Ry
+     estimated scf accuracy    <       0.00177454 Ry
+
+     iteration #156     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.056E-04 0.000E+00
+
+     total cpu time spent up to now is      415.6 secs
+
+     total energy              =   -3492.77885882 Ry
+     estimated scf accuracy    <       0.00163780 Ry
+
+     iteration #157     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.74E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.065E-04 0.000E+00
+
+     total cpu time spent up to now is      418.2 secs
+
+     total energy              =   -3492.77874615 Ry
+     estimated scf accuracy    <       0.00057641 Ry
+
+     iteration #158     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.090E-04 0.000E+00
+
+     total cpu time spent up to now is      420.8 secs
+
+     total energy              =   -3492.77893504 Ry
+     estimated scf accuracy    <       0.00064361 Ry
+
+     iteration #159     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  9.0
+
+     negative rho (up, down):  1.111E-04 0.000E+00
+
+     total cpu time spent up to now is      423.9 secs
+
+     total energy              =   -3492.77904321 Ry
+     estimated scf accuracy    <       0.00087148 Ry
+
+     iteration #160     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.127E-04 0.000E+00
+
+     total cpu time spent up to now is      426.2 secs
+
+     total energy              =   -3492.77906350 Ry
+     estimated scf accuracy    <       0.00104673 Ry
+
+     iteration #161     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.114E-04 0.000E+00
+
+     total cpu time spent up to now is      428.6 secs
+
+     total energy              =   -3492.77912439 Ry
+     estimated scf accuracy    <       0.00108136 Ry
+
+     iteration #162     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.139E-04 0.000E+00
+
+     total cpu time spent up to now is      430.8 secs
+
+     total energy              =   -3492.77916830 Ry
+     estimated scf accuracy    <       0.00120107 Ry
+
+     iteration #163     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.135E-04 0.000E+00
+
+     total cpu time spent up to now is      433.2 secs
+
+     total energy              =   -3492.77925792 Ry
+     estimated scf accuracy    <       0.00128314 Ry
+
+     iteration #164     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.164E-04 0.000E+00
+
+     total cpu time spent up to now is      435.7 secs
+
+     total energy              =   -3492.77901314 Ry
+     estimated scf accuracy    <       0.00146324 Ry
+
+     iteration #165     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.173E-04 0.000E+00
+
+     total cpu time spent up to now is      438.6 secs
+
+     total energy              =   -3492.77890684 Ry
+     estimated scf accuracy    <       0.00105161 Ry
+
+     iteration #166     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.174E-04 0.000E+00
+
+     total cpu time spent up to now is      441.0 secs
+
+     total energy              =   -3492.77881753 Ry
+     estimated scf accuracy    <       0.00087051 Ry
+
+     iteration #167     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.251E-04 0.000E+00
+
+     total cpu time spent up to now is      443.5 secs
+
+     total energy              =   -3492.77879283 Ry
+     estimated scf accuracy    <       0.00076101 Ry
+
+     iteration #168     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.329E-04 0.000E+00
+
+     total cpu time spent up to now is      445.9 secs
+
+     total energy              =   -3492.77875497 Ry
+     estimated scf accuracy    <       0.00073294 Ry
+
+     iteration #169     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.316E-04 0.000E+00
+
+     total cpu time spent up to now is      448.4 secs
+
+     total energy              =   -3492.77868485 Ry
+     estimated scf accuracy    <       0.00069389 Ry
+
+     iteration #170     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.259E-04 0.000E+00
+
+     total cpu time spent up to now is      450.9 secs
+
+     total energy              =   -3492.77866860 Ry
+     estimated scf accuracy    <       0.00064353 Ry
+
+     iteration #171     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.262E-04 0.000E+00
+
+     total cpu time spent up to now is      453.2 secs
+
+     total energy              =   -3492.77865162 Ry
+     estimated scf accuracy    <       0.00063519 Ry
+
+     iteration #172     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.249E-04 0.000E+00
+
+     total cpu time spent up to now is      455.8 secs
+
+     total energy              =   -3492.77869831 Ry
+     estimated scf accuracy    <       0.00062530 Ry
+
+     iteration #173     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.278E-04 0.000E+00
+
+     total cpu time spent up to now is      458.4 secs
+
+     total energy              =   -3492.77825220 Ry
+     estimated scf accuracy    <       0.00063488 Ry
+
+     iteration #174     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  8.0
+
+     negative rho (up, down):  1.247E-04 0.000E+00
+
+     total cpu time spent up to now is      461.2 secs
+
+     total energy              =   -3492.77950060 Ry
+     estimated scf accuracy    <       0.00207719 Ry
+
+     iteration #175     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  9.0
+
+     negative rho (up, down):  1.309E-04 0.000E+00
+
+     total cpu time spent up to now is      464.3 secs
+
+     total energy              =   -3492.77876748 Ry
+     estimated scf accuracy    <       0.00067988 Ry
+
+     iteration #176     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.318E-04 0.000E+00
+
+     total cpu time spent up to now is      466.8 secs
+
+     total energy              =   -3492.77871852 Ry
+     estimated scf accuracy    <       0.00068247 Ry
+
+     iteration #177     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.346E-04 0.000E+00
+
+     total cpu time spent up to now is      469.0 secs
+
+     total energy              =   -3492.77889232 Ry
+     estimated scf accuracy    <       0.00065544 Ry
+
+     iteration #178     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.344E-04 0.000E+00
+
+     total cpu time spent up to now is      471.5 secs
+
+     total energy              =   -3492.77909241 Ry
+     estimated scf accuracy    <       0.00082298 Ry
+
+     iteration #179     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.372E-04 0.000E+00
+
+     total cpu time spent up to now is      474.0 secs
+
+     total energy              =   -3492.77912141 Ry
+     estimated scf accuracy    <       0.00116663 Ry
+
+     iteration #180     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.393E-04 0.000E+00
+
+     total cpu time spent up to now is      476.3 secs
+
+     total energy              =   -3492.77941871 Ry
+     estimated scf accuracy    <       0.00120713 Ry
+
+     iteration #181     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.275E-04 0.000E+00
+
+     total cpu time spent up to now is      479.0 secs
+
+     total energy              =   -3492.77933874 Ry
+     estimated scf accuracy    <       0.00183162 Ry
+
+     iteration #182     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.182E-04 0.000E+00
+
+     total cpu time spent up to now is      481.4 secs
+
+     total energy              =   -3492.77960265 Ry
+     estimated scf accuracy    <       0.00166306 Ry
+
+     iteration #183     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.182E-04 0.000E+00
+
+     total cpu time spent up to now is      483.8 secs
+
+     total energy              =   -3492.77959526 Ry
+     estimated scf accuracy    <       0.00223436 Ry
+
+     iteration #184     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.194E-04 0.000E+00
+
+     total cpu time spent up to now is      486.3 secs
+
+     total energy              =   -3492.77970876 Ry
+     estimated scf accuracy    <       0.00220726 Ry
+
+     iteration #185     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.197E-04 0.000E+00
+
+     total cpu time spent up to now is      488.8 secs
+
+     total energy              =   -3492.77963748 Ry
+     estimated scf accuracy    <       0.00247762 Ry
+
+     iteration #186     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.195E-04 0.000E+00
+
+     total cpu time spent up to now is      491.6 secs
+
+     total energy              =   -3492.77946437 Ry
+     estimated scf accuracy    <       0.00232896 Ry
+
+     iteration #187     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.194E-04 0.000E+00
+
+     total cpu time spent up to now is      494.1 secs
+
+     total energy              =   -3492.77946333 Ry
+     estimated scf accuracy    <       0.00194664 Ry
+
+     iteration #188     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.211E-04 0.000E+00
+
+     total cpu time spent up to now is      496.8 secs
+
+     total energy              =   -3492.77945890 Ry
+     estimated scf accuracy    <       0.00193604 Ry
+
+     iteration #189     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.211E-04 0.000E+00
+
+     total cpu time spent up to now is      499.4 secs
+
+     total energy              =   -3492.77928945 Ry
+     estimated scf accuracy    <       0.00192059 Ry
+
+     iteration #190     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.239E-04 0.000E+00
+
+     total cpu time spent up to now is      502.2 secs
+
+     total energy              =   -3492.77915714 Ry
+     estimated scf accuracy    <       0.00157160 Ry
+
+     iteration #191     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.227E-04 0.000E+00
+
+     total cpu time spent up to now is      504.9 secs
+
+     total energy              =   -3492.77826717 Ry
+     estimated scf accuracy    <       0.00129882 Ry
+
+     iteration #192     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  8.0
+
+     negative rho (up, down):  1.234E-04 0.000E+00
+
+     total cpu time spent up to now is      508.1 secs
+
+     total energy              =   -3492.77862567 Ry
+     estimated scf accuracy    <       0.00131244 Ry
+
+     iteration #193     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.206E-04 0.000E+00
+
+     total cpu time spent up to now is      510.6 secs
+
+     total energy              =   -3492.77888108 Ry
+     estimated scf accuracy    <       0.00061685 Ry
+
+     iteration #194     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  7.0
+
+     negative rho (up, down):  1.204E-04 0.000E+00
+
+     total cpu time spent up to now is      513.7 secs
+
+     total energy              =   -3492.77882629 Ry
+     estimated scf accuracy    <       0.00074833 Ry
+
+     iteration #195     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.206E-04 0.000E+00
+
+     total cpu time spent up to now is      516.1 secs
+
+     total energy              =   -3492.77875027 Ry
+     estimated scf accuracy    <       0.00074571 Ry
+
+     iteration #196     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.220E-04 0.000E+00
+
+     total cpu time spent up to now is      518.3 secs
+
+     total energy              =   -3492.77852321 Ry
+     estimated scf accuracy    <       0.00068698 Ry
+
+     iteration #197     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.194E-04 0.000E+00
+
+     total cpu time spent up to now is      521.0 secs
+
+     total energy              =   -3492.77863674 Ry
+     estimated scf accuracy    <       0.00065369 Ry
+
+     iteration #198     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.180E-04 0.000E+00
+
+     total cpu time spent up to now is      523.7 secs
+
+     total energy              =   -3492.77866569 Ry
+     estimated scf accuracy    <       0.00060475 Ry
+
+     iteration #199     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.183E-04 0.000E+00
+
+     total cpu time spent up to now is      526.1 secs
+
+     total energy              =   -3492.77866250 Ry
+     estimated scf accuracy    <       0.00062320 Ry
+
+     iteration #200     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.166E-04 0.000E+00
+
+     total cpu time spent up to now is      528.6 secs
+
+     total energy              =   -3492.77877919 Ry
+     estimated scf accuracy    <       0.00062544 Ry
+
+     iteration #201     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.194E-04 0.000E+00
+
+     total cpu time spent up to now is      531.4 secs
+
+     total energy              =   -3492.77868011 Ry
+     estimated scf accuracy    <       0.00070091 Ry
+
+     iteration #202     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.171E-04 0.000E+00
+
+     total cpu time spent up to now is      534.1 secs
+
+     total energy              =   -3492.77878798 Ry
+     estimated scf accuracy    <       0.00064877 Ry
+
+     iteration #203     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.193E-04 0.000E+00
+
+     total cpu time spent up to now is      536.8 secs
+
+     total energy              =   -3492.77880526 Ry
+     estimated scf accuracy    <       0.00070397 Ry
+
+     iteration #204     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.186E-04 0.000E+00
+
+     total cpu time spent up to now is      539.5 secs
+
+     total energy              =   -3492.77883387 Ry
+     estimated scf accuracy    <       0.00073012 Ry
+
+     iteration #205     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.205E-04 0.000E+00
+
+     total cpu time spent up to now is      541.9 secs
+
+     total energy              =   -3492.77885554 Ry
+     estimated scf accuracy    <       0.00076307 Ry
+
+     iteration #206     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.232E-04 0.000E+00
+
+     total cpu time spent up to now is      544.3 secs
+
+     total energy              =   -3492.77896294 Ry
+     estimated scf accuracy    <       0.00079214 Ry
+
+     iteration #207     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.211E-04 0.000E+00
+
+     total cpu time spent up to now is      546.7 secs
+
+     total energy              =   -3492.77900456 Ry
+     estimated scf accuracy    <       0.00094114 Ry
+
+     iteration #208     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.234E-04 0.000E+00
+
+     total cpu time spent up to now is      548.9 secs
+
+     total energy              =   -3492.77902216 Ry
+     estimated scf accuracy    <       0.00101002 Ry
+
+     iteration #209     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.204E-04 0.000E+00
+
+     total cpu time spent up to now is      551.3 secs
+
+     total energy              =   -3492.77816294 Ry
+     estimated scf accuracy    <       0.00103744 Ry
+
+     iteration #210     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  8.0
+
+     negative rho (up, down):  1.180E-04 0.000E+00
+
+     total cpu time spent up to now is      554.5 secs
+
+     total energy              =   -3492.77868353 Ry
+     estimated scf accuracy    <       0.00498508 Ry
+
+     iteration #211     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.188E-04 0.000E+00
+
+     total cpu time spent up to now is      557.0 secs
+
+     total energy              =   -3492.77827935 Ry
+     estimated scf accuracy    <       0.00111207 Ry
+
+     iteration #212     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.186E-04 0.000E+00
+
+     total cpu time spent up to now is      559.3 secs
+
+     total energy              =   -3492.77843212 Ry
+     estimated scf accuracy    <       0.00093584 Ry
+
+     iteration #213     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.188E-04 0.000E+00
+
+     total cpu time spent up to now is      561.7 secs
+
+     total energy              =   -3492.77848815 Ry
+     estimated scf accuracy    <       0.00069715 Ry
+
+     iteration #214     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.197E-04 0.000E+00
+
+     total cpu time spent up to now is      564.3 secs
+
+     total energy              =   -3492.77838232 Ry
+     estimated scf accuracy    <       0.00062991 Ry
+
+     iteration #215     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.196E-04 0.000E+00
+
+     total cpu time spent up to now is      567.0 secs
+
+     total energy              =   -3492.77829855 Ry
+     estimated scf accuracy    <       0.00078909 Ry
+
+     iteration #216     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.186E-04 0.000E+00
+
+     total cpu time spent up to now is      569.7 secs
+
+     total energy              =   -3492.77830977 Ry
+     estimated scf accuracy    <       0.00092790 Ry
+
+     iteration #217     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.186E-04 0.000E+00
+
+     total cpu time spent up to now is      572.4 secs
+
+     total energy              =   -3492.77872577 Ry
+     estimated scf accuracy    <       0.00088961 Ry
+
+     iteration #218     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.216E-04 0.000E+00
+
+     total cpu time spent up to now is      574.8 secs
+
+     total energy              =   -3492.77919294 Ry
+     estimated scf accuracy    <       0.00059322 Ry
+
+     iteration #219     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations = 10.0
+
+     negative rho (up, down):  1.221E-04 0.000E+00
+
+     total cpu time spent up to now is      577.8 secs
+
+     total energy              =   -3492.77896793 Ry
+     estimated scf accuracy    <       0.00129528 Ry
+
+     iteration #220     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.225E-04 0.000E+00
+
+     total cpu time spent up to now is      580.2 secs
+
+     total energy              =   -3492.77893768 Ry
+     estimated scf accuracy    <       0.00097211 Ry
+
+     iteration #221     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.231E-04 0.000E+00
+
+     total cpu time spent up to now is      582.8 secs
+
+     total energy              =   -3492.77884371 Ry
+     estimated scf accuracy    <       0.00091613 Ry
+
+     iteration #222     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.236E-04 0.000E+00
+
+     total cpu time spent up to now is      585.2 secs
+
+     total energy              =   -3492.77882642 Ry
+     estimated scf accuracy    <       0.00079129 Ry
+
+     iteration #223     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.247E-04 0.000E+00
+
+     total cpu time spent up to now is      587.9 secs
+
+     total energy              =   -3492.77880073 Ry
+     estimated scf accuracy    <       0.00076924 Ry
+
+     iteration #224     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.249E-04 0.000E+00
+
+     total cpu time spent up to now is      590.8 secs
+
+     total energy              =   -3492.77883669 Ry
+     estimated scf accuracy    <       0.00073783 Ry
+
+     iteration #225     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.240E-04 0.000E+00
+
+     total cpu time spent up to now is      593.2 secs
+
+     total energy              =   -3492.77881780 Ry
+     estimated scf accuracy    <       0.00076732 Ry
+
+     iteration #226     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.241E-04 0.000E+00
+
+     total cpu time spent up to now is      596.0 secs
+
+     total energy              =   -3492.77880442 Ry
+     estimated scf accuracy    <       0.00075119 Ry
+
+     iteration #227     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.230E-04 0.000E+00
+
+     total cpu time spent up to now is      598.4 secs
+
+     total energy              =   -3492.77838231 Ry
+     estimated scf accuracy    <       0.00073546 Ry
+
+     iteration #228     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  8.0
+
+     negative rho (up, down):  1.209E-04 0.000E+00
+
+     total cpu time spent up to now is      601.5 secs
+
+     total energy              =   -3492.77809871 Ry
+     estimated scf accuracy    <       0.00098941 Ry
+
+     iteration #229     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.225E-04 0.000E+00
+
+     total cpu time spent up to now is      604.2 secs
+
+     total energy              =   -3492.77929765 Ry
+     estimated scf accuracy    <       0.00157969 Ry
+
+     iteration #230     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  6.0
+
+     negative rho (up, down):  1.227E-04 0.000E+00
+
+     total cpu time spent up to now is      607.1 secs
+
+     total energy              =   -3492.77866153 Ry
+     estimated scf accuracy    <       0.00068106 Ry
+
+     iteration #231     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.217E-04 0.000E+00
+
+     total cpu time spent up to now is      609.5 secs
+
+     total energy              =   -3492.77880113 Ry
+     estimated scf accuracy    <       0.00062762 Ry
+
+     iteration #232     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.221E-04 0.000E+00
+
+     total cpu time spent up to now is      612.2 secs
+
+     total energy              =   -3492.77864632 Ry
+     estimated scf accuracy    <       0.00070982 Ry
+
+     iteration #233     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.232E-04 0.000E+00
+
+     total cpu time spent up to now is      614.6 secs
+
+     total energy              =   -3492.77859099 Ry
+     estimated scf accuracy    <       0.00063433 Ry
+
+     iteration #234     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.255E-04 0.000E+00
+
+     total cpu time spent up to now is      617.0 secs
+
+     total energy              =   -3492.77852618 Ry
+     estimated scf accuracy    <       0.00062000 Ry
+
+     iteration #235     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.284E-04 0.000E+00
+
+     total cpu time spent up to now is      619.6 secs
+
+     total energy              =   -3492.77848578 Ry
+     estimated scf accuracy    <       0.00063929 Ry
+
+     iteration #236     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.257E-04 0.000E+00
+
+     total cpu time spent up to now is      622.4 secs
+
+     total energy              =   -3492.77845595 Ry
+     estimated scf accuracy    <       0.00066006 Ry
+
+     iteration #237     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.270E-04 0.000E+00
+
+     total cpu time spent up to now is      625.0 secs
+
+     total energy              =   -3492.77864423 Ry
+     estimated scf accuracy    <       0.00068606 Ry
+
+     iteration #238     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.290E-04 0.000E+00
+
+     total cpu time spent up to now is      627.8 secs
+
+     total energy              =   -3492.77875893 Ry
+     estimated scf accuracy    <       0.00059914 Ry
+
+     iteration #239     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.290E-04 0.000E+00
+
+     total cpu time spent up to now is      630.4 secs
+
+     total energy              =   -3492.77866963 Ry
+     estimated scf accuracy    <       0.00067588 Ry
+
+     iteration #240     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.289E-04 0.000E+00
+
+     total cpu time spent up to now is      632.7 secs
+
+     total energy              =   -3492.77866876 Ry
+     estimated scf accuracy    <       0.00063709 Ry
+
+     iteration #241     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.296E-04 0.000E+00
+
+     total cpu time spent up to now is      635.3 secs
+
+     total energy              =   -3492.77836756 Ry
+     estimated scf accuracy    <       0.00063253 Ry
+
+     iteration #242     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.280E-04 0.000E+00
+
+     total cpu time spent up to now is      637.9 secs
+
+     total energy              =   -3492.77909836 Ry
+     estimated scf accuracy    <       0.00096571 Ry
+
+     iteration #243     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.280E-04 0.000E+00
+
+     total cpu time spent up to now is      640.7 secs
+
+     total energy              =   -3492.77886927 Ry
+     estimated scf accuracy    <       0.00075583 Ry
+
+     iteration #244     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.292E-04 0.000E+00
+
+     total cpu time spent up to now is      643.4 secs
+
+     total energy              =   -3492.77878192 Ry
+     estimated scf accuracy    <       0.00079498 Ry
+
+     iteration #245     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.347E-04 0.000E+00
+
+     total cpu time spent up to now is      645.8 secs
+
+     total energy              =   -3492.77888650 Ry
+     estimated scf accuracy    <       0.00071585 Ry
+
+     iteration #246     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.373E-04 0.000E+00
+
+     total cpu time spent up to now is      648.1 secs
+
+     total energy              =   -3492.77837636 Ry
+     estimated scf accuracy    <       0.00082257 Ry
+
+     iteration #247     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.349E-04 0.000E+00
+
+     total cpu time spent up to now is      650.8 secs
+
+     total energy              =   -3492.77871676 Ry
+     estimated scf accuracy    <       0.00105068 Ry
+
+     iteration #248     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.353E-04 0.000E+00
+
+     total cpu time spent up to now is      653.7 secs
+
+     total energy              =   -3492.77860651 Ry
+     estimated scf accuracy    <       0.00059225 Ry
+
+     iteration #249     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.308E-04 0.000E+00
+
+     total cpu time spent up to now is      656.0 secs
+
+     total energy              =   -3492.77960764 Ry
+     estimated scf accuracy    <       0.00059836 Ry
+
+     iteration #250     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  8.0
+
+     negative rho (up, down):  1.245E-04 0.000E+00
+
+     total cpu time spent up to now is      659.0 secs
+
+     total energy              =   -3492.77849179 Ry
+     estimated scf accuracy    <       0.00217108 Ry
+
+     iteration #251     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations = 10.0
+
+     negative rho (up, down):  1.207E-04 0.000E+00
+
+     total cpu time spent up to now is      662.1 secs
+
+     total energy              =   -3492.77829131 Ry
+     estimated scf accuracy    <       0.00065774 Ry
+
+     iteration #252     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.234E-04 0.000E+00
+
+     total cpu time spent up to now is      664.5 secs
+
+     total energy              =   -3492.77829218 Ry
+     estimated scf accuracy    <       0.00124459 Ry
+
+     iteration #253     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.235E-04 0.000E+00
+
+     total cpu time spent up to now is      667.4 secs
+
+     total energy              =   -3492.77871517 Ry
+     estimated scf accuracy    <       0.00095393 Ry
+
+     iteration #254     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.234E-04 0.000E+00
+
+     total cpu time spent up to now is      669.8 secs
+
+     total energy              =   -3492.77850457 Ry
+     estimated scf accuracy    <       0.00059449 Ry
+
+     iteration #255     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.241E-04 0.000E+00
+
+     total cpu time spent up to now is      672.4 secs
+
+     total energy              =   -3492.77821029 Ry
+     estimated scf accuracy    <       0.00065597 Ry
+
+     iteration #256     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.216E-04 0.000E+00
+
+     total cpu time spent up to now is      675.2 secs
+
+     total energy              =   -3492.77861609 Ry
+     estimated scf accuracy    <       0.00149775 Ry
+
+     iteration #257     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.240E-04 0.000E+00
+
+     total cpu time spent up to now is      677.5 secs
+
+     total energy              =   -3492.77869409 Ry
+     estimated scf accuracy    <       0.00063406 Ry
+
+     iteration #258     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.227E-04 0.000E+00
+
+     total cpu time spent up to now is      679.9 secs
+
+     total energy              =   -3492.77868218 Ry
+     estimated scf accuracy    <       0.00061418 Ry
+
+     iteration #259     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.240E-04 0.000E+00
+
+     total cpu time spent up to now is      682.3 secs
+
+     total energy              =   -3492.77862508 Ry
+     estimated scf accuracy    <       0.00061915 Ry
+
+     iteration #260     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.273E-04 0.000E+00
+
+     total cpu time spent up to now is      684.9 secs
+
+     total energy              =   -3492.77857657 Ry
+     estimated scf accuracy    <       0.00061480 Ry
+
+     iteration #261     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.318E-04 0.000E+00
+
+     total cpu time spent up to now is      687.7 secs
+
+     total energy              =   -3492.77843681 Ry
+     estimated scf accuracy    <       0.00061545 Ry
+
+     iteration #262     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.326E-04 0.000E+00
+
+     total cpu time spent up to now is      690.2 secs
+
+     total energy              =   -3492.77835062 Ry
+     estimated scf accuracy    <       0.00072178 Ry
+
+     iteration #263     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.329E-04 0.000E+00
+
+     total cpu time spent up to now is      692.8 secs
+
+     total energy              =   -3492.77837455 Ry
+     estimated scf accuracy    <       0.00083420 Ry
+
+     iteration #264     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.321E-04 0.000E+00
+
+     total cpu time spent up to now is      695.5 secs
+
+     total energy              =   -3492.77843864 Ry
+     estimated scf accuracy    <       0.00077848 Ry
+
+     iteration #265     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.325E-04 0.000E+00
+
+     total cpu time spent up to now is      698.0 secs
+
+     total energy              =   -3492.77829108 Ry
+     estimated scf accuracy    <       0.00069257 Ry
+
+     iteration #266     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.313E-04 0.000E+00
+
+     total cpu time spent up to now is      700.8 secs
+
+     total energy              =   -3492.77832061 Ry
+     estimated scf accuracy    <       0.00099812 Ry
+
+     iteration #267     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.317E-04 0.000E+00
+
+     total cpu time spent up to now is      703.3 secs
+
+     total energy              =   -3492.77885454 Ry
+     estimated scf accuracy    <       0.00087226 Ry
+
+     iteration #268     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.328E-04 0.000E+00
+
+     total cpu time spent up to now is      706.2 secs
+
+     total energy              =   -3492.77869448 Ry
+     estimated scf accuracy    <       0.00063264 Ry
+
+     iteration #269     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.322E-04 0.000E+00
+
+     total cpu time spent up to now is      708.6 secs
+
+     total energy              =   -3492.77876145 Ry
+     estimated scf accuracy    <       0.00063261 Ry
+
+     iteration #270     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.320E-04 0.000E+00
+
+     total cpu time spent up to now is      710.8 secs
+
+     total energy              =   -3492.77873607 Ry
+     estimated scf accuracy    <       0.00068227 Ry
+
+     iteration #271     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.304E-04 0.000E+00
+
+     total cpu time spent up to now is      713.2 secs
+
+     total energy              =   -3492.77870658 Ry
+     estimated scf accuracy    <       0.00066915 Ry
+
+     iteration #272     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.264E-04 0.000E+00
+
+     total cpu time spent up to now is      715.6 secs
+
+     total energy              =   -3492.77921553 Ry
+     estimated scf accuracy    <       0.00065131 Ry
+
+     iteration #273     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.267E-04 0.000E+00
+
+     total cpu time spent up to now is      718.5 secs
+
+     total energy              =   -3492.77832814 Ry
+     estimated scf accuracy    <       0.00136080 Ry
+
+     iteration #274     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  3.0
+
+     negative rho (up, down):  1.270E-04 0.000E+00
+
+     total cpu time spent up to now is      721.5 secs
+
+     total energy              =   -3492.77828226 Ry
+     estimated scf accuracy    <       0.00099420 Ry
+
+     iteration #275     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.309E-04 0.000E+00
+
+     total cpu time spent up to now is      724.2 secs
+
+     total energy              =   -3492.77828969 Ry
+     estimated scf accuracy    <       0.00096556 Ry
+
+     iteration #276     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.291E-04 0.000E+00
+
+     total cpu time spent up to now is      726.9 secs
+
+     total energy              =   -3492.77836941 Ry
+     estimated scf accuracy    <       0.00094372 Ry
+
+     iteration #277     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.227E-04 0.000E+00
+
+     total cpu time spent up to now is      729.6 secs
+
+     total energy              =   -3492.77814588 Ry
+     estimated scf accuracy    <       0.00078948 Ry
+
+     iteration #278     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.327E-04 0.000E+00
+
+     total cpu time spent up to now is      732.4 secs
+
+     total energy              =   -3492.77914214 Ry
+     estimated scf accuracy    <       0.00151412 Ry
+
+     iteration #279     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.320E-04 0.000E+00
+
+     total cpu time spent up to now is      735.4 secs
+
+     total energy              =   -3492.77877459 Ry
+     estimated scf accuracy    <       0.00063282 Ry
+
+     iteration #280     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.320E-04 0.000E+00
+
+     total cpu time spent up to now is      738.2 secs
+
+     total energy              =   -3492.77877362 Ry
+     estimated scf accuracy    <       0.00068819 Ry
+
+     iteration #281     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.319E-04 0.000E+00
+
+     total cpu time spent up to now is      740.6 secs
+
+     total energy              =   -3492.77875135 Ry
+     estimated scf accuracy    <       0.00069302 Ry
+
+     iteration #282     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.334E-04 0.000E+00
+
+     total cpu time spent up to now is      742.8 secs
+
+     total energy              =   -3492.77846773 Ry
+     estimated scf accuracy    <       0.00068399 Ry
+
+     iteration #283     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.354E-04 0.000E+00
+
+     total cpu time spent up to now is      745.9 secs
+
+     total energy              =   -3492.77833884 Ry
+     estimated scf accuracy    <       0.00073056 Ry
+
+     iteration #284     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.351E-04 0.000E+00
+
+     total cpu time spent up to now is      748.2 secs
+
+     total energy              =   -3492.77836358 Ry
+     estimated scf accuracy    <       0.00086965 Ry
+
+     iteration #285     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.357E-04 0.000E+00
+
+     total cpu time spent up to now is      751.1 secs
+
+     total energy              =   -3492.77831209 Ry
+     estimated scf accuracy    <       0.00080305 Ry
+
+     iteration #286     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.357E-04 0.000E+00
+
+     total cpu time spent up to now is      753.5 secs
+
+     total energy              =   -3492.77837716 Ry
+     estimated scf accuracy    <       0.00090302 Ry
+
+     iteration #287     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.342E-04 0.000E+00
+
+     total cpu time spent up to now is      755.8 secs
+
+     total energy              =   -3492.77845092 Ry
+     estimated scf accuracy    <       0.00077653 Ry
+
+     iteration #288     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.326E-04 0.000E+00
+
+     total cpu time spent up to now is      758.3 secs
+
+     total energy              =   -3492.77856733 Ry
+     estimated scf accuracy    <       0.00068510 Ry
+
+     iteration #289     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.325E-04 0.000E+00
+
+     total cpu time spent up to now is      760.8 secs
+
+     total energy              =   -3492.77858117 Ry
+     estimated scf accuracy    <       0.00061394 Ry
+
+     iteration #290     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.319E-04 0.000E+00
+
+     total cpu time spent up to now is      763.4 secs
+
+     total energy              =   -3492.77890529 Ry
+     estimated scf accuracy    <       0.00060826 Ry
+
+     iteration #291     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.333E-04 0.000E+00
+
+     total cpu time spent up to now is      765.9 secs
+
+     total energy              =   -3492.77882508 Ry
+     estimated scf accuracy    <       0.00080835 Ry
+
+     iteration #292     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.334E-04 0.000E+00
+
+     total cpu time spent up to now is      768.2 secs
+
+     total energy              =   -3492.77878931 Ry
+     estimated scf accuracy    <       0.00076059 Ry
+
+     iteration #293     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.371E-04 0.000E+00
+
+     total cpu time spent up to now is      770.6 secs
+
+     total energy              =   -3492.77881748 Ry
+     estimated scf accuracy    <       0.00072738 Ry
+
+     iteration #294     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.338E-04 0.000E+00
+
+     total cpu time spent up to now is      772.9 secs
+
+     total energy              =   -3492.77881493 Ry
+     estimated scf accuracy    <       0.00074833 Ry
+
+     iteration #295     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.323E-04 0.000E+00
+
+     total cpu time spent up to now is      775.6 secs
+
+     total energy              =   -3492.77866985 Ry
+     estimated scf accuracy    <       0.00075185 Ry
+
+     iteration #296     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.331E-04 0.000E+00
+
+     total cpu time spent up to now is      778.5 secs
+
+     total energy              =   -3492.77848996 Ry
+     estimated scf accuracy    <       0.00063483 Ry
+
+     iteration #297     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  2.0
+
+     negative rho (up, down):  1.340E-04 0.000E+00
+
+     total cpu time spent up to now is      781.0 secs
+
+     total energy              =   -3492.77863020 Ry
+     estimated scf accuracy    <       0.00066547 Ry
+
+     iteration #298     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.333E-04 0.000E+00
+
+     total cpu time spent up to now is      783.3 secs
+
+     total energy              =   -3492.77870355 Ry
+     estimated scf accuracy    <       0.00059532 Ry
+
+     iteration #299     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.331E-04 0.000E+00
+
+     total cpu time spent up to now is      785.6 secs
+
+     total energy              =   -3492.77871074 Ry
+     estimated scf accuracy    <       0.00063670 Ry
+
+     iteration #300     ecut=    50.00 Ry     beta= 0.20
+     Davidson diagonalization with overlap
+     ethr =  1.69E-07,  avg # of iterations =  1.0
+
+     negative rho (up, down):  1.331E-04 0.000E+00
+
+     total cpu time spent up to now is      788.1 secs
+
+     total energy              =   -3492.77871580 Ry
+     estimated scf accuracy    <       0.00064187 Ry
+
+     End of self-consistent calculation
+
+     convergence NOT achieved after 300 iterations: stopping
+
+     Writing config to output data dir ./tmp_hydroxyl_dg02/hydroxyl_dg02.save/ :
+     XML data file, charge density distributed wavefunctions
+ 
+     init_run     :      3.77s CPU      4.43s WALL (       1 calls)
+     electrons    :    738.62s CPU    783.49s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :      0.56s CPU      0.64s WALL (       1 calls)
+     potinit      :      1.23s CPU      1.26s WALL (       1 calls)
+     hinit0       :      1.45s CPU      1.34s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :    237.75s CPU    260.93s WALL (     300 calls)
+     sum_band     :     73.45s CPU     81.78s WALL (     300 calls)
+     v_of_rho     :      8.05s CPU      9.12s WALL (     301 calls)
+     newd         :     45.89s CPU     48.45s WALL (     301 calls)
+     PAW_pot      :    274.45s CPU    271.19s WALL (     301 calls)
+     mix_rho      :     64.12s CPU     74.33s WALL (     300 calls)
+     energy_dftd3 :      0.33s CPU      0.33s WALL (       1 calls)
+
+     Called by c_bands:
+     init_us_2    :      1.99s CPU      2.29s WALL (     601 calls)
+     cegterg      :    233.07s CPU    255.71s WALL (     300 calls)
+
+     Called by *egterg:
+     cdiaghg      :     11.70s CPU     13.10s WALL (     901 calls)
+                                       13.09s GPU  (     901 calls)
+     h_psi        :     93.29s CPU    102.18s WALL (     902 calls)
+     s_psi        :     30.49s CPU     33.49s WALL (     902 calls)
+     g_psi        :      0.25s CPU      0.29s WALL (     601 calls)
+
+     Called by h_psi:
+     h_psi:calbec :      0.07s CPU      0.11s WALL (     902 calls)
+     vloc_psi     :     60.39s CPU     66.15s WALL (     902 calls)
+                                       66.14s GPU  (     902 calls)
+     add_vuspsi   :     32.34s CPU     35.40s WALL (     902 calls)
+
+     General routines
+     calbec       :      0.08s CPU      0.12s WALL (    1202 calls)
+     fft          :     14.86s CPU     17.15s WALL (    3913 calls)
+                                        1.77s GPU  (    3612 calls)
+     ffts         :      6.08s CPU     14.36s WALL (   36877 calls)
+                                        7.76s GPU  (   36576 calls)
+     fftw         :      0.31s CPU     64.32s WALL (   20512 calls)
+                                       63.36s GPU  (   20512 calls)
+     interpolate  :     25.18s CPU     26.46s WALL (     301 calls)
+     davcio       :      0.01s CPU      0.24s WALL (      35 calls)
+ 
+     Parallel routines
+ 
+     PWSCF        :  12m23.18s CPU  13m 9.36s WALL
+
+ 
+   This run was terminated on:   9:37: 1  20Dec2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=
+Warning: ieee_invalid is signaling
+Warning: ieee_divide_by_zero is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP
